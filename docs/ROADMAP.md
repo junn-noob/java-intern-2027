@@ -1,75 +1,87 @@
-# Lộ trình 24 tuần • 17/12/2026 – 02/06/2027
+# Lộ trình Java Backend Hà Nội • 24 tuần
 
-[Trang chính](../README.md) · [Chuẩn thi](RULES.md) · [Đề nghiệm thu](ASSESSMENTS.md) · [Đặc tả Wallet](ENTERPRISE_WORKPLACE_GUIDE.md) · [Đối chiếu JD](HIRING.md)
+[Trang chính](../README.md) · [Luật và cách chấm](RULES.md) · [Đề thi](ASSESSMENTS.md) · [Hợp đồng Wallet](ENTERPRISE_WORKPLACE_GUIDE.md#wallet) · [Hồ sơ ứng tuyển](HIRING.md)
 
-**Đích đến** — Ứng tuyển Java Backend Intern/Fresher tại Hà Nội. Một dự án xuyên suốt, một nhánh cho từng ticket. Học đến đâu phải để lại thứ người khác chạy, đọc và chất vấn được đến đó.
+**Mục tiêu hè 2027** — Tự nhận và bàn giao một thay đổi Java Backend, truy vấn đúng dữ liệu, sửa được lỗi trong code lạ và bảo vệ quyết định khi phỏng vấn. Học trên một ví mô phỏng, dùng dữ liệu giả. Mỗi hàng trong lịch là một sản phẩm phải kiểm chứng, không phải danh sách video cần xem.
 
-**Quỹ thời gian** — 24 tuần lịch, mỗi tuần từ thứ Năm đến thứ Tư. Tuần 8 dành cho Tết và thi lại nếu cần. 23 tuần hoạt động × 6 buổi × 4,5 giờ = **621 giờ dự kiến**. Ba ngày 03–05/06 là đệm ngoài 24 tuần. Khi hụt giờ, ưu tiên tiêu chí nghiệm thu, kiểm tra lại lịch ứng tuyển và ghi phần hoãn vào sổ.
+## Quỹ giờ và nhịp làm việc
 
-**Mỗi tuần** — Buổi 1 chốt ticket và viết ví dụ. Buổi 2–4 làm từng phần nhỏ với test. Buổi 5 đọc code lạ, review PR, bổ sung test. Buổi 6 thi, ghi sổ, lên lịch ôn. Lập hồ sơ từ tuần 1. Mỗi tuần đọc 3 JD còn hạn và đánh dấu điều kiện loại sớm. Nộp ngay khi phù hợp.
+- **17/12/2026–02/06/2027** gồm 24 tuần thứ Năm đến thứ Tư, trong đó tuần 8 dành cho Tết. 23 tuần hoạt động × 6 buổi × 3,5 giờ = **483 giờ kế hoạch**. Tối đa thêm 1 giờ mỗi buổi khi còn sức. Phần bắt buộc không dựa vào 138 giờ tăng thêm. Ngày 03–05/06 để dự phòng.
+- **Buổi 1–5** mỗi tuần đi từ chốt ticket và dự đoán ca lỗi, học mẫu, tự làm, gây lỗi có kiểm soát, đến review và bàn giao. **Buổi 6** thi theo [đúng phạm vi đã học](ASSESSMENTS.md), rà nợ và chọn việc cần cắt. Mọi tuần hoạt động đều có tiếng Anh, code lạ và đối chiếu tuyển dụng theo [luật](RULES.md).
+- **Sau hai tuần đầu** đối chiếu số buổi thật, thời gian để hoàn thành ticket và số bài phải học lại. Nếu dưới 18 giờ/tuần trung bình hoặc còn nợ quá hạn, áp dụng chế độ thu gọn ở cuối bảng. Không tự ghi đạt khi hết tuần.
 
-## 1. Java Core, sửa lỗi và test
+## Chặng 1 · Java và sửa lỗi · 4 tuần
 
-| Tuần | Trọng tâm | Đầu ra bắt buộc | DSA |
+| Tuần | Học trước khi làm | Bằng chứng để chốt tuần | Bài luyện chính |
 |---|---|---|---|
-| 01 · 17–23/12 | E0, Day 7–9. Ngoại lệ, tiền, thời gian, enum, record, Git, debugger | Hợp đồng tiền VND chạy bằng JDK, bảng chuyển trạng thái, tái hiện lỗi U4 và T6, PR đầu tiên | #206 #21 #20 |
-| 02 · 24–30/12 | Day 10–12. Maven Wrapper, JUnit, List/Deque, Map/Set, equals/hashCode, Comparator | Module `wallet/` tự build. Test tham số hóa cho phí. Sửa U1–U6, đọc được stack trace. Đối chiếu khóa thay đổi sau khi đưa vào Map | #1 #242 #49 #347 |
-| 03 · 31/12–06/01 | Day 13–14. Generics, Stream, tách chính sách phí, xử lý lỗi giữa luồng | T1–T14 xanh, lịch sử không mất khi giao dịch bị từ chối. Viết test mới bằng dữ liệu khác. Đối soát theo tài khoản bằng vòng lặp và Stream | #155 #232 #141 #876 |
-| 04 · 07–13/01 | Race condition, vùng tới hạn, executor, log, dòng lệnh và HTTP | E1. Hai thao tác đồng thời không chi vượt số dư mô phỏng. Dùng đồng bộ khởi chạy và giới hạn chờ. Truy vết một request bằng log | #704 #33 #209 |
+| 01 · 17–23/12 | E0, mảng, chuỗi, ngoại lệ, tiền VND, đồng hồ cố định, Git | Day 7 chạy bằng JDK, bảng kỳ vọng độc lập, test đỏ/xanh, PR đầu tiên. Tái hiện T6, chưa cần sửa | #26 #14 |
+| 02 · 24–30/12 | Day 8–9, enum, record, List, Map/Set, khóa bất biến, debugger, Maven Wrapper và JUnit | Dựng module wallet, test phí tham số hóa. Sửa U1–U6. Truy vết T6 và T10. Đọc PR đầu tiên của người khác | #217 #1 #242 |
+| 03 · 31/12–06/01 | Stack, queue, Deque, generics, Stream, chính sách phí và lịch sử | Sửa T1–T9, T12–T14. Viết test tái hiện T10–T11. So kết quả đối soát bằng vòng lặp và Stream | #20 #155 #232 |
+| 04 · 07–13/01 | Linked List, tách validation và cập nhật trạng thái, xử lý lỗi giữa luồng | **E1**. 20/20 ca cũ mở rộng và hai test tự viết. Module Wallet báo phí, chuyển trong RAM, chạy từ bản sạch. Chưa yêu cầu đa luồng | #876 #206 |
 
-**Lịch tuần 1** — Buổi 1 thi E0. Buổi 2 làm Day 7. Buổi 3 kiểm thử lại với dữ liệu lạ. Buổi 4 làm Day 8. Buổi 5 điều tra Day 9. Buổi 6 thi tuần bằng một thay đổi nhỏ trên mã cũ. Không giả định đã qua E0. Khi trượt thì dùng buổi kế tiếp để vá và thi lại đúng hạn.
+**Sáu buổi khởi động** — B1 thi E0. B2 chốt hợp đồng Day 7 và dữ liệu mẫu. B3 học xử lý lỗi rồi tự viết. B4 thử biên phí, thời gian và dữ liệu sai. B5 tái hiện T6, gửi hoặc tự review diff, ghi một nhận xét bằng tiếng Anh. B6 thi tuần trên mảng hoặc chuỗi đã ôn. Nếu E0 trượt, thay khối phụ thuộc bằng ôn và thi lại, giữ lịch tiếng Anh và đọc code.
 
-## 2. SQL và dữ liệu giao dịch
+## Chặng 2 · SQL và dữ liệu · 4 tuần gồm kỳ nghỉ
 
-Mỗi tuần 5–7 có hai bài DSA và năm bài SQL. Dùng sáu khung luyện đầu buổi cho hai bài DSA và bốn bài SQL. Làm bài SQL thứ năm trong khối dự án trên dữ liệu Wallet, vẫn bấm giờ và tự giải. Bài lạnh của kỳ thi luôn là biến thể mới.
-
-| Tuần | Trọng tâm | Đầu ra bắt buộc | Bài luyện |
+| Tuần | Học trước khi làm | Bằng chứng để chốt tuần | Bài luyện chính |
 |---|---|---|---|
-| 05 · 14–20/01 | Docker Compose, PostgreSQL, khóa và ràng buộc, Flyway, JOIN, GROUP BY | Dựng DB trống bằng migration. Seed cố định, ERD, chỉ ra một truy vấn nhân đôi doanh thu và test bắt sai | #53 #238 · S01–05 |
-| 06 · 21–27/01 | JDBC, PreparedStatement, HikariCP, transaction, CTE, window, index | Chạy giao dịch qua một connection, chèn lỗi sau ghi nợ, chứng minh rollback. Đọc kế hoạch trên ít nhất 10.000 dòng giả lập | #26 #438 · S06–10 |
-| 07 · 28/01–03/02 | Hai phiên SQL, khóa, isolation, deadlock, đối soát | Thi E2 lần đầu. Đổi thứ tự hai giao dịch, giải thích kết quả và xác minh bất biến bằng truy vấn độc lập | #567 #128 · S11–15 |
-| 08 · 04–10/02 | Đệm Tết, không mở bài mới | Hạn dự phòng E2 ngày 10/02. Nếu đã đạt thì nghỉ. Không cộng giờ dự phòng vào giờ đã học | Không giao bài mới |
+| 05 · 14–20/01 | PostgreSQL trong Compose, kiểu dữ liệu, khóa, ràng buộc, JOIN, GROUP BY, Flyway | ERD, migration từ DB trống, seed tái lập, test phát hiện cộng trùng. Mở PR để một người khác thử chạy | #21 #141 · S01–S03 |
+| 06 · 21–27/01 | JDBC, PreparedStatement, connection pool, transaction, chỉ mục, tìm kiếm nhị phân | Truy vấn tham số hóa, chuyển tiền bằng một connection, chèn lỗi giữa hai lần ghi và xác nhận rollback bằng kết nối mới | #704 #34 · S04–S06 |
+| 07 · 28/01–03/02 | CTE, window function, đối soát, hai phiên Read Committed, ôn cửa sổ trượt | **E2**. Tìm và giải thích một số dư lệch, đọc kế hoạch SELECT, chứng minh dữ liệu chưa commit không lọt sang phiên khác | #209 · S07–S08, S11, S12 |
+| 08 · 04–10/02 | Đệm Tết | Không giao nội dung hay kỳ thi mới. Dự phòng thi lại E2 đến 10/02. Nếu đã đạt thì nghỉ | — |
 
-## 3. Spring Boot và bản ứng tuyển đầu tiên
+Trong tuần 5–7, dùng hai buổi làm truy vấn ngay trên ticket dự án. S06 cần học cách chọn dòng mới nhất và xử lý trùng thời gian trước khi giải. Các bài S09, S10, S13–S15 đi theo tính năng ở các tuần sau.
 
-| Tuần | Trọng tâm | Đầu ra bắt buộc | DSA |
+## Chặng 3 · Spring Boot và REST · 6 tuần
+
+| Tuần | Học trước khi làm | Bằng chứng để chốt tuần | Bài luyện chính |
 |---|---|---|---|
-| 09 · 11–17/02 | HTTP, JSON, REST, IoC, constructor injection, DTO, validation, OpenAPI | Một luồng POST và GET chạy xuyên suốt. Test hợp đồng thành công, body sai, tài nguyên thiếu. CV một trang có liên kết chạy được | #560 #739 #215 |
-| 10 · 18–24/02 | JPA, vòng đời entity, proxy, transaction, N+1, phân trang | So sánh số câu SQL cho 1 và 20 giao dịch, kiểm thử rollback qua Spring. Chứng minh trang không lặp khi trùng thời gian | #703 #34 #153 |
-| 11 · 25/02–03/03 | Spring Security, danh tính, quyền sở hữu, log và lỗi API | Ma trận hai người dùng, một quản trị viên, một khách. Test phủ GET và POST chéo quyền. Chạy kiểm thử API và PostgreSQL trong CI | #104 #226 #102 |
-| 12 · 04–10/03 | Đóng gói, cấu hình, CI, tài liệu và demo | E3. Một lệnh khởi động ứng dụng và DB sạch. README tiếng Anh, 5 lệnh gọi mẫu, bản demo 3 phút, PR và CV khớp bằng chứng | #98 #110 |
+| 09 · 11–17/02 | HTTP, JSON, Spring Boot, IoC, constructor injection, controller và DTO | Chạy một POST và GET qua lớp nghiệp vụ có sẵn. Giải thích mã HTTP. Viết CV một trang có liên kết chạy được | #49 #387 |
+| 10 · 18–24/02 | JPA, quan hệ entity, service, transaction qua proxy, exception mapping | Kết nối PostgreSQL, chặn dữ liệu sai và kiểm thử rollback qua bean thật. So sánh với bản JDBC | #53 #238 · S10 |
+| 11 · 25/02–03/03 | Spring Security, xác thực và quyền sở hữu. Học node cây, đệ quy, DFS trước bài cây | Test khách, chủ, người khác cho cả đọc và chuyển. Nhờ người khác chạy một luồng theo README | #104 #226 |
+| 12 · 04–10/03 | Validation, lỗi nhất quán, API test, đóng gói bản đầu. Học BFS, BST | **Demo ứng tuyển chậm nhất ngày 10/03.** Từ DB sạch, chạy app, tạo và tra giao dịch, từ chối sai quyền, thiếu tiền và dữ liệu sai. Có năm lệnh mẫu và video hoặc demo trực tiếp 3 phút | #102 #98 |
+| 13 · 11–17/03 | Phân trang ổn định, lazy loading, N+1, hợp đồng OpenAPI, chỉ mục | So query cho trang 1 và 20 dòng. Chứng minh không trùng khi cùng timestamp. Có review và sửa theo phản hồi | #110 #230 · S14–S15 |
+| 14 · 18–24/03 | CI, integration test, config, Dockerfile, Compose. Học biểu diễn đồ thị và tập đã thăm | **E3**. Dựng app và DB bằng một lệnh, kiểm tra quyền kiểm toán, README tiếng Anh, CI đúng commit, xử lý một yêu cầu đổi API | #200 #133 |
 
-**Chiến dịch sớm** — Mục tiêu nội bộ là có bản demo trước 10/03. Không dùng ngày này để suy ra hạn của bất kỳ doanh nghiệp nào. Nếu chưa qua E3, gửi bản đang chạy và ghi rõ phạm vi thật.
+**Phân biệt hai mốc** — Tuần 12 cần bản nhỏ để nhà tuyển dụng xem được. Tuần 14 phải giao được cho người khác vận hành. Bản demo chỉ chạy trong môi trường thử với dữ liệu giả. Nêu rõ chưa kiểm chứng gửi lặp và ghi đồng thời. Nộp theo hạn thật, không chờ kỳ thi.
 
-## 4. Độ tin cậy và vận hành
+## Chặng 4 · Độ tin cậy và triển khai · 5 tuần
 
-| Tuần | Trọng tâm | Đầu ra bắt buộc | DSA |
+| Tuần | Học trước khi làm | Bằng chứng để chốt tuần | Bài luyện chính |
 |---|---|---|---|
-| 13 · 11–17/03 | Idempotency, unique constraint, gửi lại khi mất phản hồi | Một khóa cùng nội dung trả cùng giao dịch. Đổi nội dung bị từ chối. Test cả hai request cùng đến | #236 #200 #133 |
-| 14 · 18–24/03 | Cạnh tranh ghi, thứ tự khóa, timeout, retry có giới hạn | 20 lệnh tranh một số dư, đối soát sau mỗi vòng. Ghi kết quả của 10 vòng và thời gian chờ tối đa | #207 #70 #198 |
-| 15 · 25–31/03 | Tích hợp dịch vụ ngoài, lỗi mạng, retry, trạng thái gửi | Mô phỏng dịch vụ thông báo chậm hoặc mất kết nối. Không giữ giao dịch DB chờ HTTP, không ghi nợ lại khi gửi lại | #322 #300 #55 |
-| 16 · 01–07/04 | Linux, container, health, log, cấu hình, triển khai thử | Dựng bản thử cô lập, đổi cấu hình sai, tìm lỗi qua log, phục hồi bản trước. Ghi lại lệnh và mốc thời gian | #134 #14 #151 |
-| 17 · 08–14/04 | Đo tải và tối ưu dựa trên dữ liệu | Kịch bản k6 hoặc JMeter lặp lại được, p95, lỗi, thông lượng, truy vấn chậm trước/sau, kết quả đối soát | #217 #387 #56 |
-| 18 · 15–21/04 | Đọc PR lạ, kiểm tra mã có AI hỗ trợ, đổi yêu cầu | Tìm một lỗi ngầm bằng test. Nếu lõi đã xanh, chọn tối đa một phần mở rộng bên dưới. Nếu chưa, vá ca sai có rủi ro cao nhất | #57 #435 |
-| 19 · 22–28/04 | Diễn tập sự cố và bàn giao | E4. Người khác khởi động được, tái hiện sự cố, đối soát và phục hồi theo hướng dẫn. Có báo cáo nguyên nhân và test ngăn tái phát | #76 #146 #230 |
+| 15 · 25–31/03 | Khóa chống lặp theo chủ thể, ràng buộc duy nhất, mất phản hồi sau commit. Học topo và truy hồi cơ bản | Một khóa không tạo hai giao dịch, đổi nội dung bị từ chối, không đọc được kết quả của chủ khác | #207 #70 · S13 |
+| 16 · 01–07/04 | Race condition, executor, barrier, khóa hàng, thứ tự khóa, giới hạn chờ, DP một chiều | Chạy 20 yêu cầu tranh số dư theo đặc tả, đối soát 10 vòng. Ghi lỗi từng luồng. Thử lại với cùng khóa | #198 · S09 |
+| 17 · 08–14/04 | Linux, cấu hình, cổng mạng, health, log, triển khai và khôi phục. Học greedy và khoảng | Đưa bản đã đóng gói lên một máy Linux, VM hoặc môi trường Linux cô lập thứ hai. Dựng lại, kiểm tra rồi quay về bản tương thích mà dữ liệu vẫn còn | #55 #56 |
+| 18 · 15–21/04 | Timeout, giám sát, đo tải, đọc PR lạ. Học Comparator và heap trước top-k | Tiêm một lỗi dịch vụ ngoài giả lập, đo p95, thông lượng, tỷ lệ lỗi và đối soát. Một người khác thử hướng dẫn chạy hoặc dùng quy trình tự kiểm | #435 #347 |
+| 19 · 22–28/04 | Điều tra sự cố, bàn giao, phản biện quyết định | **E4**. Chẩn đoán từ triệu chứng, phục hồi, xác minh số dư, thêm regression test, ghi một báo cáo sự cố | #215 #703 |
 
-**Phần mở rộng phải tự chứng minh giá trị.** Chỉ chọn một nếu có JD đích hoặc vấn đề đo được. RabbitMQ hoặc Kafka cho hàng đợi thông báo với xử lý trùng và thư lỗi. Redis cho luồng đọc có số đo và chính sách dữ liệu cũ. Cloud thử nghiệm nếu có tài khoản được phép, giới hạn chi phí và cách gỡ tài nguyên. AI cho tác vụ phụ có dữ liệu giả, đánh giá đầu ra và phương án dự phòng. Không gắn mô hình vào quyết định số dư. Không yêu cầu mua dịch vụ.
+Tối đa một phần mở rộng khi đã xong phần chính, có JD hoặc số liệu biện minh và còn thời gian. Chọn Redis cho đường đọc, một broker cho thông báo hoặc AI cho tác vụ phụ với dữ liệu giả. Không đòi hỏi hạ tầng trả phí. Khi dùng cloud cần biết cách tắt và gỡ tài nguyên. Không dùng hệ thống thật để thử tải.
 
-## 5. Thi tuyển và bàn giao
+## Chặng 5 · Vòng tuyển dụng · 5 tuần
 
-| Tuần | Bài thi thực tế | Bằng chứng |
+| Tuần | Tình huống | Bằng chứng để chốt tuần |
 |---|---|---|
-| 20 · 29/04–05/05 | Thi thử vòng lọc hồ sơ, logic và SQL | Một người đọc CV trong 60 giây, ghi ba chỗ thiếu bằng chứng. Sửa và liên kết lại đúng PR |
-| 21 · 06–12/05 | Phỏng vấn Java, DSA, đọc tài liệu tiếng Anh | Thu âm phần trình bày 2 phút, sửa câu yếu và làm lại bài thuật toán sau 24 giờ |
-| 22 · 13–19/05 | Sửa lỗi trong repo lạ và trả lời review | PR nhỏ có test tái hiện, làm rõ một yêu cầu mơ hồ, cập nhật sau phản biện |
-| 23 · 20–26/05 | E5-A. Phỏng vấn kỹ thuật độc lập | Điểm riêng, câu sai, mã thi và lịch kiểm tra lại. Cập nhật tình trạng hồ sơ thật |
-| 24 · 27/05–02/06 | E5-B. Thực hành thay đổi sản phẩm và bàn giao | Đề mới, người chấm xác nhận, CV cuối, tài liệu chạy và kế hoạch vá lỗi còn lại |
+| 20 · 29/04–05/05 | Vòng lọc CV, SQL, logic và nghe đọc tiếng Anh | Người đọc thử có 60 giây xác định dự án, đóng góp và bằng chứng. Thống kê lỗi vòng lọc |
+| 21 · 06–12/05 | Phỏng vấn Java, DSA và debug | Trình bày dự án 2 phút bằng tiếng Anh, xử lý ba câu hỏi tiếp nối và biến thể từng trượt |
+| 22 · 13–19/05 | Thay đổi trên mã không tự viết | PR nhỏ trên bản sao được phép, giải quyết xung đột và phản hồi review. Ghi rõ phần nào làm với người thật |
+| 23 · 20–26/05 | **E5-A**. Vòng kỹ thuật | DSA mới, truy vấn sai, lỗi Java, biện minh một dòng CV bằng kết quả chạy |
+| 24 · 27/05–02/06 | **E5-B**. Vòng làm việc | Hỏi lại yêu cầu, sửa code lạ, chạy test, bàn giao tiếng Anh. Hai vòng chấm riêng, không lấy trung bình |
 
-Từ tuần 20 trở đi dùng các khung DSA/SQL cho biến thể chưa gặp, ưu tiên bài từng trượt. Sau phỏng vấn thật ghi lỗ hổng trong 24 giờ, không lưu đề mật. Ngày 03–05/06 dùng cho phỏng vấn hay thi lại. Không có offer vẫn có thể đạt E5 và ngược lại.
+## Khi thiếu thời gian
 
-## Danh mục bài và cách tính
+1. Giữ buổi thi, tiếng Anh, kiểm tra đúng sai và hạn ứng tuyển. Chuyển 15 bài DSA mở rộng, công nghệ phụ và tối ưu chưa có số đo ra khỏi tuần.
+2. Chia ticket thành lát nhỏ chạy xuyên suốt. Ví dụ giao POST chuyển tiền và GET theo ID trước bộ lọc lịch sử. Ghi rõ phần chưa xong, không đánh dấu đã đạt cả giai đoạn.
+3. Sau hai tuần dưới ngưỡng 18 giờ hoặc hai lần trượt cùng kỹ năng, dành hai khối dự án kế tiếp cho lỗi gây trượt. Chốt lịch bù theo giờ thực trong sổ. Nếu phải dời E3/E4, vẫn giao bản demo an toàn nhỏ nhất đúng tuần 12 và ghi rõ giới hạn. Không bù bằng thức trắng.
 
-**60 bài DSA** gồm 9 bài lịch sử (#121 #283 #125 #167 #11 #3 #75 #42 #15) và 51 mã LeetCode mới ở bảng trên. Chín bài cũ giữ nguyên ghi nhận lịch sử. Khi chọn lại để thi phải theo luật hiện hành. Đếm riêng số bài đã tự giải, bài có trợ giúp và bài qua kiểm tra lại. Chỉ ghi “sẵn sàng” cho một dạng khi giải được biến thể chưa xem. Tổng bài là mục tiêu luyện, không thay điểm thi.
+## Danh mục luyện tập
+
+**60 mã DSA** gồm 9 bài lịch sử (#121 #283 #125 #167 #11 #3 #75 #42 #15), 36 bài chính trong lịch và 15 bài mở rộng dưới đây. Mã là số bài LeetCode. Với dạng mới, học khái niệm, truy vết bằng tay và làm một ví dụ có hướng dẫn trước lần thi độc lập. Nếu chưa học thì chuyển bài mới sang khung học và thi bằng dạng đã biết. Tuần 20–24 luyện đề lạ, không chạy số lượng.
+
+| Chỉ sau khi nắm được | Bài mở rộng |
+|---|---|
+| Chuỗi, bảng băm và cửa sổ trượt | #151 #128 #560 #438 #567 #76 |
+| Ngăn xếp, danh sách liên kết và tìm kiếm nhị phân | #739 #146 #33 #153 |
+| Cây, quy hoạch động và greedy | #236 #322 #300 #134 #57 |
 
 **15 bài SQL** dùng dữ liệu [Wallet](ENTERPRISE_WORKPLACE_GUIDE.md#wallet). Nộp file SQL, seed, bảng kỳ vọng và kết quả thật. Chủ động thêm tài khoản chưa có giao dịch, ngày không phát sinh, hai dòng cùng thời điểm, hai chủ khác nhau, một lần gửi lặp và một bút toán lệch trên bản dữ liệu thử riêng. Để tránh học thuộc kết quả, mentor thay một chi tiết dữ liệu và yêu cầu dự đoán thay đổi trước khi chạy lại.
 

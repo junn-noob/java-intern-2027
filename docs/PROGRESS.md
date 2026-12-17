@@ -11,7 +11,7 @@
 | Tiến độ | Day 1–6, Review 01, Challenge 01–04. Lần code gần nhất 03/11, cách mốc này 44 ngày | Khả năng làm lại sau gián đoạn |
 | Java và OOP | Các bài về kế thừa, interface, SOLID, defensive copy, String | Giải thích bằng ví dụ mới. Không suy điểm mới từ điểm lịch sử |
 | DSA và SQL | 9 mã DSA theo nhật ký trước v4.0, 0/15 bài SQL | 51 mã mới, truy vấn dữ liệu và biến thể độc lập |
-| Tính đúng | JDK 21 biên dịch được 79 file Java cũ. Kiểm tra độc lập dưới đây là mốc kỹ thuật của mã, không phải điểm thi của người học | Chưa có bài sửa được chấm theo v4.0 |
+| Tính đúng | JDK 21 biên dịch được 79 file Java cũ. Kiểm tra độc lập dưới đây là mốc kỹ thuật của mã, không phải điểm thi của người học | Chưa có bài sửa được chấm từ khi tái khởi động |
 | Công cụ, hệ thống | Repo có Git và các lớp chạy bằng main | Chưa thấy bằng chứng Maven, JUnit, SQL, Spring, CI, vận hành, teamwork thực tế hoặc phỏng vấn tiếng Anh trong bài nộp |
 
 ### Kiểm tra mở rộng trên mã gốc `079f837`
@@ -24,21 +24,25 @@
 
 Một số ca là yêu cầu mở rộng. Không hồi tố điểm Day 6 hoặc Challenge 04. Tuyên bố cũ về tính nguyên tử chưa vượt T10–T11. Các dòng giải thích viết sẵn trong `EdgeCaseTest` có thể trái với giá trị thực vừa chạy. Không lấy chúng làm kết quả.
 
-## Nhật ký v4.0 • chỉ nối thêm
+## Nhật ký v5.0 • chỉ nối thêm
 
-Chưa có buổi được chấm. Chép mẫu sau cho mỗi buổi, mỗi lần thi và mỗi lần đính chính. Không tạo dữ liệu mẫu như thể đã học.
+Bản nâng cấp lộ trình không tạo kết quả học. E0 chưa thi ở mốc bàn giao. Chép mẫu cho mỗi lần học, thi hoặc đính chính. Đọc từ cuối lên để xác định trạng thái hiện tại.
 
 ```text
-Ngày, giờ Hà Nội / tuần / buổi / lượt thi / người chấm hoặc SELF
-Mục tiêu và điều kiện nghiệm thu đã chốt
-Phút thực / hỏi lạnh / bài DSA hoặc SQL / số hint / AI dùng ở đâu
-Nhánh hoặc phiên bản / file / lệnh chạy / kết quả thực tế
-Ca sai nhỏ nhất / kỳ vọng / thực tế / nguyên nhân / test chống tái phát
-E0: số câu đúng, phút code, ca chính + biên + ẩn, bất biến và Big-O
-Tuần hoặc E1–E5: A____ B____ C____ D____ E____ / tổng / điều kiện loại / bằng chứng
-Kết luận: OPEN hoặc DONE cho buổi học, SELF hoặc FAIL hoặc PASS cho bài thi
-Việc phải vá / hẹn 24 giờ / hẹn 7 ngày / đã trả nợ bằng chứng nào
-Trạng thái sau buổi / được phép học gì tiếp
+Ngày giờ Hà Nội / tuần / buổi / loại HỌC, LUYỆN hoặc THI / lượt
+Ticket / yêu cầu đã chốt / dạng bài đã học
+Phút thực / hỏi lại / DSA hoặc SQL / số gợi ý / AI đã hỗ trợ gì
+Nhánh, commit hoặc bản nộp / lệnh / kỳ vọng / kết quả / test chống tái phát
+Tiếng Anh: nguồn, số ý đúng nếu có kiểm tra, phần trình bày
+Người review hoặc mô phỏng / ý kiến nhận được / thay đổi sau review
+E0: đúng bao nhiêu câu, phút code, ca chính, biên, bổ sung, bất biến và Big-O
+Tuần hoặc E1–E5: A____ B____ C____ D____ E____ / điểm / điều kiện loại
+Xác minh: người chấm hoặc tự kiểm / liên kết lượt gốc và lượt kiểm tra chéo
+Kết luận: OPEN, DONE (buổi học) hoặc FAIL, SELF, PROVISIONAL, PASS (thi)
+Lỗi cần vá / hạn 24 giờ / hạn 7 ngày / bằng chứng trả nợ
+Phần bị khóa / phần được học tiếp / trạng thái mới nhất
 ```
 
-Cuối tuần ghi thêm số giờ thực, bài tự giải duy nhất, nợ quá hạn, ba câu phản biện, PR đã review, JD đã đọc và phần phải cắt nếu trễ. Nếu rời khóa rồi quay lại, mentor đọc kết quả gần nhất, kiểm tra nợ và áp dụng luật 4.
+**Cuối tuần** — Ghi số giờ thực, số bài chính tự giải lần đầu, bài còn trợ giúp, kết quả 5 ý tiếng Anh và một bằng chứng review. Đính kèm mã hoặc đường dẫn riêng cho JD đã đọc, không lưu dữ liệu ứng viên nhạy cảm.
+
+**Cuối mỗi cặp tuần hoạt động** — Tổng giờ hai tuần chia hai, thời gian hoàn tất ticket, lỗi tái diễn, hạng mục đã cắt, hạn bù và lý do. Dưới 18 giờ/tuần hoặc có nợ quá hạn thì áp dụng [chế độ thu gọn](ROADMAP.md). Với E5 ghi riêng A và B. Không đổi PROVISIONAL thành PASS chỉ vì đã qua thời gian.

@@ -1,54 +1,57 @@
 # Java Backend • Intern / Fresher Hà Nội • Hè 2027
 
-**junn-noob · v4.0 · 17/12/2026 – 05/06/2027**
+**junn-noob · v5.0 · 17/12/2026 – 05/06/2027**
 
-**Trạng thái ban đầu — KHÓA Day 7.** Buổi tới thi **E0**. Tra [sổ tiến độ](docs/PROGRESS.md) để biết kết quả mới nhất. Chỉ cập nhật sổ khi có bằng chứng.
+**Mốc bàn giao — E0 chưa thi, Day 7 đang khóa.** Mở [sổ tiến độ](docs/PROGRESS.md) để xem trạng thái mới nhất. Khi bắt đầu, làm [bài E0](docs/ASSESSMENTS.md). Không tự đổi điểm hoặc trạng thái sau khi đọc tài liệu.
 
-> **Chuẩn tốt nghiệp** — Nhận một yêu cầu còn mơ hồ, hỏi đúng, đọc code lạ, viết test bắt lỗi, sửa được trong thời hạn và bảo vệ thay đổi trước người review. Người khác phải chạy lại được từ một bản checkout sạch.
+> Mỗi tuần phải giao được một thay đổi có thể chạy lại. Khi thi, tự xử lý dữ liệu chưa thấy, bảo vệ quyết định và sửa một yêu cầu mới trong thời hạn.
 
-| Tôi cần làm gì? | Mở tài liệu |
+## Kế hoạch 24 tuần
+
+| Tuần | Hạn | Mốc bắt buộc |
+|---|---|---|
+| 1–4 | 13/01/2027 | **E1** · Java Core, Git, Maven, JUnit, 20/20 ca legacy và hai test mới |
+| 5–8 | 03/02, đệm đến 10/02 | **E2** · PostgreSQL và JDBC, truy vấn đối soát, rollback qua hai kết nối. Tuần 8 dành cho Tết |
+| 9–14 | 10/03 và 24/03 | **Demo tuần 12** để ứng tuyển. **E3 tuần 14** có API, phân quyền, kiểm thử tích hợp, CI và khởi động từ bản sạch |
+| 15–19 | 28/04 | **E4** · Chống gửi trùng, tranh chấp ghi, triển khai Linux ở môi trường thứ hai và phục hồi sau lỗi |
+| 20–24 | 26/05 và 02/06 | **E5-A và E5-B** · Hai vòng riêng về kỹ thuật và bàn giao trên mã lạ. Ngày 03–05/06 dự phòng |
+
+**21 giờ/tuần hoạt động** gồm 6 buổi × 3,5 giờ. Trong 23 tuần học có 483 giờ dự kiến, đã gồm 30 phút tiếng Anh mỗi buổi, kiểm thử, review và thi. Sau hai tuần đối chiếu giờ thật. Theo dõi và nộp hồ sơ từ khi đủ điều kiện. Hạn trong bảng là mốc luyện tập.
+
+| Việc cần làm | Tài liệu có thẩm quyền |
 |---|---|
-| Bắt đầu buổi tiếp theo, ra đề, thi lại | [Đề E0, Day 7 và các kỳ thi E1–E5](docs/ASSESSMENTS.md) |
-| Biết điều gì khiến bài bị loại dù đủ điểm | [18 luật, 20 tiêu chí chấm và quy trình thi lại](docs/RULES.md) |
-| Xem tuần này phải giao gì, học DSA và SQL nào | [Lộ trình 24 tuần](docs/ROADMAP.md) |
-| Hiểu nghiệp vụ, học từ lỗi, thực hành trên dự án | [Sổ tay kỹ thuật và đặc tả Wallet](docs/ENTERPRISE_WORKPLACE_GUIDE.md) |
-| So khớp yêu cầu tuyển dụng với hồ sơ | [JD thực tế và chiến dịch Hà Nội](docs/HIRING.md) |
-| Tiếp quản lớp, ghi điểm và nợ kiến thức | [Sổ tiến độ](docs/PROGRESS.md) · [Hướng dẫn mentor](AGENTS.md) |
+| Chọn ticket, bài chính và phần có thể cắt | [Lịch 24 tuần, 60 mã DSA và 15 bài SQL](docs/ROADMAP.md) |
+| Phân biệt học, luyện, thi, tự kiểm và thi lại | [18 luật và thang điểm](docs/RULES.md) |
+| Bắt đầu E0, Day 7 hoặc ra đề cuối chặng | [Đề thực hành và ca kiểm thử](docs/ASSESSMENTS.md) |
+| Xác định số dư đúng, phạm vi API, review và triển khai | [Hợp đồng Wallet và sổ tay kỹ thuật](docs/ENTERPRISE_WORKPLACE_GUIDE.md) |
+| Luyện tiếng Anh, lọc JD và ghi bằng chứng CV | [Đối chiếu tuyển dụng](docs/HIRING.md) |
+| Dạy tiếp, ghi nợ và kiểm chứng kết quả | [Hướng dẫn mentor](AGENTS.md) · [Sổ tiến độ](docs/PROGRESS.md) |
 
-## Ba việc quan trọng nhất
+## Kiểm tra từ thư mục gốc bằng JDK 21
 
-1. **Thi lại nền tảng.** Đóng tài liệu, tắt gợi ý AI, trả lời 10 câu và live-code 30 phút. Chưa có bài thi thì chưa có điểm.
-2. **Chứng minh lỗi trên bài cũ.** Bản gốc vượt **11/20** ca kiểm tra mới. Chữ `Đ` làm lỗi cửa sổ trượt. Tài khoản có vừa đủ tiền và phí vẫn bị từ chối. Khi đích từ chối ghi có, nguồn có thể đã bị ghi nợ. Xem [hợp đồng kiểm thử](docs/ASSESSMENTS.md#legacy).
-3. **Theo một dự án đến cùng.** Xây ví mô phỏng từ Java 21 tới PostgreSQL, Spring Boot, CI và vận hành. Ưu tiên SQL, REST, giao dịch, phân quyền, kiểm thử, debug và bàn giao. Bắt đầu theo dõi tin ngay, ứng tuyển khi khớp điều kiện, không chờ xong khóa.
+### Mã của người học
 
-## Mốc kiểm tra
-
-| Hạn | Bằng chứng phải có |
-|---|---|
-| 17/12/2026 · E0 | Đề lạnh và lời giải tự viết, chưa cấp PASS |
-| 13/01/2027 · E1 | 20/20 ca công khai, kiểm thử bổ sung, Java Core và Maven |
-| 10/02 · E2 | Giao dịch JDBC trên PostgreSQL, đối soát, rollback, hai phiên cạnh tranh |
-| 10/03 · E3 | API có xác thực, chặn truy cập chéo, CI và demo từ bản sạch |
-| 28/04 · E4 | Không ghi nợ trùng khi gửi lại, điều tra và phục hồi sự cố |
-| 02/06 · E5 | Hai vòng phỏng vấn độc lập, sửa code lạ, demo và bảo vệ CV |
-| 03–05/06 | Ba ngày dự phòng cho thi lại hoặc phỏng vấn |
-
-## Chạy kiểm tra tại thư mục gốc
-
-Cần JDK 21 với `java` và `javac`. Biên dịch thành công rồi mới chạy lệnh kế tiếp. Không cần Maven, thư viện ngoài hay quyền mạng cho bài này.
+Bản gốc đạt **11/20** ca kiểm tra mở rộng. Kiểm tra cả chuỗi Unicode, phí sát hạn mức và đích từ chối nhận tiền. Đây là mốc mã nguồn cần cải thiện, không quy đổi sang điểm cá nhân. Xem [hợp đồng 20 ca](docs/ASSESSMENTS.md#legacy).
 
 ```powershell
 javac --release 21 -encoding UTF-8 -d out/assessment training/ReadinessCheck.java GiaiDoan1/day06/NoRepeatSubstring.java GiaiDoan1/challenge04/*.java
 java -cp out/assessment training.ReadinessCheck
 ```
 
-Thêm `text` hoặc `transfer` ở cuối lệnh thứ hai để khoanh vùng. Mã thoát `1` báo còn ca sai, `0` báo qua các ca đã chạy. Sửa mã xong phải biên dịch lại. Bộ kiểm tra này tách khỏi bài nộp và cố ý phơi bày lỗi còn tồn tại. Không dùng số ca xanh thay điểm thi.
+Chỉ chạy sau khi biên dịch thành công. Thêm `text` hoặc `transfer` ở cuối lệnh thứ hai để khoanh vùng. Mã thoát 1 báo còn ca sai, 0 báo qua các ca đã chạy. Sửa mã xong phải biên dịch lại.
+
+### Công cụ chấm
+
+```powershell
+javac --release 21 -encoding UTF-8 -d out/assessment training/Grade.java training/GradeTest.java
+java -cp out/assessment training.GradeTest
+```
+
+Bộ này kiểm tra logic chấm điểm, không thay kỳ thi. Xem [cách nhập kết quả](docs/RULES.md). Tự kiểm đủ điều kiện có thể mở tạm bài tiếp theo. Chỉ xác minh độc lập mới được ghi PASS.
 
 ## Hồ sơ trước v4.0
 
-**Bản ghi lịch sử, giữ nguyên điểm và nhận xét cũ.** Các quy tắc, liên kết máy cá nhân và tuyên bố kỹ thuật bên dưới thuộc thời điểm ghi. Khi có khác biệt, dùng tài liệu v4.0 phía trên. Đọc mã trực tiếp ở [Day 6](GiaiDoan1/day06), [Review 01](GiaiDoan1/review01) và [Challenge 04](GiaiDoan1/challenge04).
-
----
+**Bản ghi lịch sử giữ nguyên.** Điểm, liên kết máy cá nhân và nhận xét bên dưới thuộc thời điểm ghi. Dùng tài liệu v5.0 phía trên để điều hành buổi mới. Đọc trực tiếp [Day 6](GiaiDoan1/day06), [Review 01](GiaiDoan1/review01) và [Challenge 04](GiaiDoan1/challenge04).
 
 ## 📝 NHẬT KÝ HỌC TẬP
 
