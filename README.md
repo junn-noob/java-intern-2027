@@ -1,6 +1,6 @@
 # ⚔️ HIẾN PHÁP HỌC TẬP — JAVA BACKEND INTERN / FRESHER 2027
 
-> **Phiên bản:** 3.1 IRON DISCIPLINE EDITION *(Kỷ luật tuyệt đối • Vượt nắng thắng mưa)*  
+> **Phiên bản:** 3.2 FINAL LOCKED *(Enterprise Core + Iron Discipline — Đóng băng sửa đổi kế hoạch, chỉ thi hành)*  
 > **Hiệu lực tái hiệu chỉnh:** 17/12/2026 → 06/2027 *(nối tiếp v2.0 từ sau Day 6 & Challenge 04)*  
 > **Tính chất:** Đây là tài liệu gốc duy nhất (Single Source of Truth). Bất kỳ mentor/AI/thầy nào tiếp quản đều PHẢI đọc và cưỡng chế thi hành bộ luật này. Không có ngoại lệ, không có thương lượng.  
 > **Kỹ sư (Mentee):** `junn-noob`  
@@ -475,7 +475,7 @@ flowchart LR
 | Buổi | Trọng tâm Doanh nghiệp | Thuật toán (DSA) | Output bắt buộc |
 |------|------------------------|------------------|-----------------|
 | Warm-up | Kiểm tra lại Day 1–6 (10 câu bản chất + 1 bài live-code) | Ôn Two Pointers / Sliding Window | Báo cáo lỗ hổng cần vá |
-| Day 7 | **Exception Handling chuẩn Production:** Checked vs Unchecked, Call Stack Unwinding, `try-with-resources`, Custom Business Exception hierarchy | #206 Reverse Linked List | Module xử lý lỗi tập trung + không nuốt exception |
+| Day 7 | **Exception Handling & Kiểu dữ liệu Doanh nghiệp:** Checked vs Unchecked, Call Stack Unwinding, `try-with-resources`, Custom Business Exception + **`BigDecimal` (`RoundingMode`) cho tiền tệ & `java.time.Instant` (UTC)** thay `double`/`Date` | #206 Reverse Linked List | Module xử lý lỗi fail-fast (cấm gán ngầm giá trị sai) + không nuốt exception |
 | Day 8 | **Enum, Static & Java 17–21:** Enum State Machine, `record`, `sealed class`, Switch Expression, `Optional` đúng cách | #21 Merge Two Sorted Lists | Order/Payment State Machine bằng Enum + Record |
 | Day 9 | **Bug Hunter #1 & Debugger Mastery:** Đọc/debug code người khác bằng IntelliJ Breakpoints, đọc Stack Trace, Git Branch & PR đầu tiên | #20 Valid Parentheses (Stack) | Sửa ≥ 3 bug ẩn + Pull Request tự review |
 
@@ -483,7 +483,7 @@ flowchart LR
 | Buổi | Trọng tâm Doanh nghiệp | Thuật toán (DSA) | Output bắt buộc |
 |------|------------------------|------------------|-----------------|
 | Day 10 | **List & Stack/Queue Internals:** `ArrayList` resize 1.5x vs `LinkedList` cache locality, `ArrayDeque`, `Comparable`/`Comparator` | #155 Min Stack | Benchmark & phân tích chọn cấu trúc dữ liệu |
-| Day 11 | **HashMap Deep Dive:** Bucket, hash, collision, load factor 0.75, Treeify (8). **Tự cài `MyHashMap<K,V>` bản tinh gọn** | #1 Two Sum & #242 Valid Anagram | `MyHashMap.java` + test collision |
+| Day 11 | **HashMap Deep Dive (giới hạn 1 buổi):** Bucket, hash, collision, load factor 0.75, Treeify (8). **Tự cài `MyHashMap<K,V>` bản rút gọn** | #1 Two Sum & #242 Valid Anagram | `MyHashMap.java` + test collision |
 | Day 12 | **Hợp đồng `equals()` & `hashCode()` + `TreeMap`/`PriorityQueue`:** Bẫy quên override trong Entity/Map, khi nào dùng Heap/TreeMap | #49 Group Anagrams & #347 Top K Frequent | Demo tái hiện bug mất phần tử trong HashMap + cách vá |
 
 #### Tuần 3 (31/12/2026 → 06/01/2027) — Generics, Stream API & Multithreading
@@ -492,11 +492,12 @@ flowchart LR
 | Day 13 | **Generics & Functional Programming:** Type Erasure, Wildcards (PECS), Lambda, Stream API (lazy evaluation, `collect`, bẫy `parallelStream`) | #704 Binary Search & #33 Search Rotated Array | Pipeline xử lý dữ liệu bằng Stream + Generic Response |
 | Day 14 | **Multithreading & Concurrency thực chiến:** Thread lifecycle, Race Condition, `synchronized`, `volatile`, `Atomic`, `ConcurrentHashMap`, `ExecutorService` & `CompletableFuture` | #209 Minimum Size Subarray Sum | Demo tái hiện Race Condition trừ tiền 2 luồng + sửa an toàn |
 
-#### Tuần 4 (07/01 → 14/01/2027) — Maven, Logging, Testing cơ bản & Checkpoint GĐ1
+#### Tuần 4 (07/01 → 14/01/2027) — Maven, Logging, Linux/HTTP nền tảng & Checkpoint GĐ1
 - **Build & Vận hành:** Chuyển sang dự án **Maven (`pom.xml`)**, quản lý dependency, ghi log chuẩn bằng **SLF4J + Logback** (thay `System.out.println`).
+- **Linux/CLI & Mạng nền tảng:** Thành thạo `curl`, `grep`, `tail -f`, `ps/ss`, `docker logs`; hiểu bản chất **HTTP Request/Response, TCP/TLS, `4xx` vs `5xx`**.
 - **Kiểm thử:** Nhập môn **JUnit 5** (viết unit test có cấu trúc Arrange–Act–Assert).
 - **Bug Hunter #2:** Đọc hiểu & refactor 1 codebase nhỏ có lỗi Concurrency + Null + Collection.
-- **🏆 CHECKPOINT GĐ1:** Mini Core Service chạy bằng Maven, dùng Java 21, Concurrent-safe, SLF4J Logging, JUnit 5 pass 100%, kèm Class & Sequence Diagram Mermaid.
+- **🏆 CHECKPOINT GĐ1:** Mini Core Service chạy bằng Maven, dùng Java 21 + `BigDecimal`/`Instant`, Concurrent-safe, SLF4J Logging, JUnit 5 pass 100%, kèm Class & Sequence Diagram Mermaid.
 
 ---
 
@@ -525,10 +526,10 @@ flowchart LR
 ### GIAI ĐOẠN 3: SPRING BOOT, SECURITY & BẢN MVP CHO CỬA SỔ ĐỢT 1
 *Tuần 9–13 (12/02 → 18/03/2027 — Mốc sinh tử: Nộp sớm Đợt 1 trước 15/03/2027)*
 
-#### Tuần 9–10: Spring Core, Layered Architecture & Spring Data JPA
+#### Tuần 9–10: Spring Core, Contract-First API & Spring Data JPA
 - IoC Container, Constructor Injection, Bean Lifecycle & Scopes (bẫy lưu state trong Singleton Bean), Spring Profiles (`dev`/`prod`), Spring AOP.
-- Kiến trúc chuẩn doanh nghiệp: `Controller → Service → Repository`, DTO + MapStruct, Bean Validation (`@Valid`), `@ControllerAdvice` chuẩn hóa format lỗi, SpringDoc OpenAPI (Swagger).
-- **Spring Data JPA / Hibernate thực chiến:** Entity lifecycle, Lazy vs Eager, phát hiện & triệt tiêu **N+1 Query** (`JOIN FETCH` / `@EntityGraph`), Pagination/Sorting, và các bẫy làm hỏng **`@Transactional`**.
+- Kiến trúc chuẩn doanh nghiệp: `Controller → Service → Repository`, DTO + MapStruct, Bean Validation (`@Valid`), `@ControllerAdvice` chuẩn hóa format lỗi, **chốt OpenAPI (Swagger) Contract** để phối hợp FE/Mobile/QA.
+- **Spring Data JPA / Hibernate thực chiến:** Entity lifecycle, Lazy vs Eager, phát hiện & triệt tiêu **N+1 Query** (`JOIN FETCH` / `@EntityGraph`), **Offset vs Cursor/Keyset Pagination** cho bảng lớn, **Soft Delete vs Hard Delete**, và các bẫy làm hỏng **`@Transactional`**.
 - DSA bổ sung: Tree BFS/DFS cơ bản (`#104, #226, #102, #98`) & Binary Search (`#34`).
 
 #### Tuần 11: Spring Security 6, JWT & Bảo Mật API Nền Tảng
@@ -547,15 +548,17 @@ flowchart LR
 ### GIAI ĐOẠN 4: NÂNG CẤP FLAGSHIP PROJECT CHUẨN DOANH NGHIỆP (KHÁC BIỆT 2027)
 *Tuần 14–19 (19/03 → 29/04/2027 — Tách biệt khỏi 70% ứng viên CRUD thuần)*
 
-#### Tuần 14–15: Concurrency Control, Idempotency & Redis
+#### Tuần 14–15: Concurrency Control, Idempotency, Redis & Gọi Dịch Vụ Ngoài An Toàn
 - Triển khai **chống xử lý trùng / quá bán (Double-spending / Overselling)**: `Idempotency-Key` + DB Locking / Redis Distributed Lock.
+- **Gọi dịch vụ ngoài chuẩn Production (`RestClient`/`WebClient`):** Bắt buộc cấu hình **Connect/Read Timeout + Retry có giới hạn**, và **tách HTTP call chậm ra khỏi `@Transactional`** để không làm cạn HikariCP Connection Pool.
 - **Redis Caching** (Cache-aside, đặt TTL, vô hiệu hóa cache khi ghi) & **Rate Limiting** chống spam/brute-force API nhạy cảm.
 - Chạy **Load Test bằng k6 hoặc JMeter** (ví dụ 200–500 concurrent requests), ghi nhận số liệu trước/sau tối ưu vào README.
 
-#### Tuần 16–17: Messaging Bất Đồng Bộ, Bảo Mật Dữ Liệu 2027 & Integration Test
-- Tích hợp **RabbitMQ hoặc Kafka cơ bản** cho luồng bất đồng bộ (gửi thông báo biến động số dư / xác nhận đơn hàng) kèm cơ chế **Retry & Dead Letter Queue (DLQ)**.
+#### Tuần 16–17: 1 Message Broker, Bảo Mật Dữ Liệu 2027 & Integration Test
+- Chọn **DUY NHẤT 1 Broker** (**RabbitMQ** nếu ưu tiên làm chủ sâu nhanh, hoặc **Kafka** nếu nhắm Viettel/Bank/One Mount — không ôm cả hai) cho luồng bất đồng bộ kèm **Retry & Dead Letter Queue (DLQ)**.
 - **Tuân thủ An ninh dữ liệu 2027** *(gắn với Luật BVDLCN 01/2026 & Luật An ninh dữ liệu 01/07/2027)*: OWASP Top 10 checklist cho REST API, **PII Masking** trong log (che SĐT/CCCD/STK/Email), bảng **Audit Log** truy vết thao tác nhạy cảm.
-- Viết Integration Test với **Testcontainers** (chạy DB thật trong test) + **Spring Boot Actuator** & Structured Logging.
+- Viết Integration Test (có thể dùng **Testcontainers** hoặc DB Docker test riêng) + **Spring Boot Actuator** (`/health`) & Structured Logging.
+- *(Tùy chọn điểm cộng 2027 — chỉ làm khi đã xong hết lõi trên):* Tích hợp 1 External AI API endpoint có Timeout, Rate Limit, lọc PII trước khi gửi và ép Structured JSON Output.
 
 #### Tuần 18–19: Hoàn Thiện Portfolio, DSA & 80 Câu Hỏi Tủ
 - Củng cố DSA chạm mốc **~60 bài LeetCode + 15 bài SQL** (tập trung bài hay ra đề Intern VN; bổ sung Graph `#200` và DP căn bản `#70, #198, #322`).

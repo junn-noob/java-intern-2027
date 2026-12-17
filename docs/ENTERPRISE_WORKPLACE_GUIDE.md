@@ -1,7 +1,16 @@
 # 🏢 SỔ TAY THỰC CHIẾN MÔI TRƯỜNG DOANH NGHIỆP (ENTERPRISE WORKPLACE GUIDE)
 
-> **Tài liệu bổ trợ cho:** [README.md](../README.md) (Hiến pháp v3.1 — Iron Discipline Edition)  
+> **Tài liệu bổ trợ cho:** [README.md](../README.md) (Hiến pháp v3.2 FINAL LOCKED)  
 > **Mục tiêu:** Thu hẹp khoảng cách từ *“sinh viên biết viết code chạy được”* sang *“kỹ sư Intern/Fresher hòa nhập nhanh, làm việc kỷ luật và linh hoạt trong mọi đội nhóm kỹ thuật”*.
+
+---
+
+## 0. QUY TẮC KỸ THUẬT DOANH NGHIỆP HAY BỊ BỎ SÓT (BẮT BUỘC NẮM)
+
+- **Tiền tệ & Thời gian:** Tiền tệ dùng `BigDecimal` + `RoundingMode` (CẤM `float`/`double` vì sai số IEEE-754). Thời gian lưu DB và truyền API dùng UTC (`Instant` / `OffsetDateTime`).
+- **Fail-Fast Validation:** Khi dữ liệu đầu vào sai (null, âm, sai định dạng), ném exception rõ ràng ngay lập tức — CẤM gán ngầm giá trị mặc định (`0`, `"UNKNOWN"`) làm ẩn bug.
+- **Gọi dịch vụ ngoài & Transaction Boundary:** Mọi `RestClient`/`WebClient` call PHẢI có Connect/Read Timeout. **CẤM gọi HTTP/tác vụ mạng chậm bên trong `@Transactional`** (sẽ giữ kết nối DB và làm sập HikariCP Pool khi có tải).
+- **Linux/CLI tối thiểu:** Nắm chắc `curl -i`, `docker compose logs -f`, `grep`, `tail -n`, `ps`/`ss` (hoặc `netstat`) để tự kiểm tra log và cổng dịch vụ trên server test.
 
 ---
 
