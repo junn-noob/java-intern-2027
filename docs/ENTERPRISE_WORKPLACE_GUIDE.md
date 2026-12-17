@@ -1,130 +1,109 @@
-# 🏢 SỔ TAY THỰC CHIẾN MÔI TRƯỜNG DOANH NGHIỆP (ENTERPRISE WORKPLACE GUIDE)
+# Sổ tay kỹ thuật • Java Backend Hà Nội
 
-> **Tài liệu bổ trợ cho:** [README.md](../README.md) (Hiến pháp v3.2 FINAL LOCKED)  
-> **Mục tiêu:** Thu hẹp khoảng cách từ *“sinh viên biết viết code chạy được”* sang *“kỹ sư Intern/Fresher hòa nhập nhanh, làm việc kỷ luật và linh hoạt trong mọi đội nhóm kỹ thuật”*.
+[Trang chính](../README.md) · [Lộ trình](ROADMAP.md) · [Bài thi](ASSESSMENTS.md) · [JD gốc](HIRING.md)
 
----
+Dùng từng mục khi làm ticket. Với mỗi quyết định, hãy trả lời **điều gì phải luôn đúng, cơ chế nào bảo vệ nó, và test nào sẽ thất bại nếu bỏ cơ chế đó?**
 
-## 0. QUY TẮC KỸ THUẬT DOANH NGHIỆP HAY BỊ BỎ SÓT (BẮT BUỘC NẮM)
+## 1. Học từ mã đang có
 
-- **Tiền tệ & Thời gian:** Tiền tệ dùng `BigDecimal` + `RoundingMode` (CẤM `float`/`double` vì sai số IEEE-754). Thời gian lưu DB và truyền API dùng UTC (`Instant` / `OffsetDateTime`).
-- **Fail-Fast Validation:** Khi dữ liệu đầu vào sai (null, âm, sai định dạng), ném exception rõ ràng ngay lập tức — CẤM gán ngầm giá trị mặc định (`0`, `"UNKNOWN"`) làm ẩn bug.
-- **Gọi dịch vụ ngoài & Transaction Boundary:** Mọi `RestClient`/`WebClient` call PHẢI có Connect/Read Timeout. **CẤM gọi HTTP/tác vụ mạng chậm bên trong `@Transactional`** (sẽ giữ kết nối DB và làm sập HikariCP Pool khi có tải).
-- **Linux/CLI tối thiểu:** Nắm chắc `curl -i`, `docker compose logs -f`, `grep`, `tail -n`, `ps`/`ss` (hoặc `netstat`) để tự kiểm tra log và cổng dịch vụ trên server test.
+| Mã | Điểm cần sửa trong cách hiểu | Bài thực hành |
+|---|---|---|
+| [StringInternalsDemo](../GiaiDoan1/day06/StringInternalsDemo.java) | `==` kiểm tra đồng nhất tham chiếu. `intern()` có thể trả đối tượng chuẩn đã có. Không giả định thời điểm JVM tính hash. Một lần đo thời gian không chứng minh hệ số tăng tốc chung | Viết dự đoán trước khi chạy. Thay đổi nguồn tạo chuỗi và giải thích kết quả |
+| [NoRepeatSubstring](../GiaiDoan1/day06/NoRepeatSubstring.java) | Đơn vị UTF-16, Unicode code point và ký tự hiển thị có thể khác nhau. Ví dụ cũ với `á` vẫn nằm dưới 256 | Nêu miền đầu vào trước khi hứa độ phức tạp. Truy vết trường hợp dấu tổ hợp và emoji |
+| [BaseAccount](../GiaiDoan1/challenge04/BaseAccount.java) | Giá trị mặc định có thể che giấu tài khoản sai. Sao chép mảng chỉ sao chép các tham chiếu chứa trong đó | Sửa phần tử ở mảng đầu vào và đầu ra rồi kiểm tra trạng thái thật. Phân biệt phần tử bất biến với đối tượng còn thay đổi được |
+| [CheckingAccount](../GiaiDoan1/challenge04/CheckingAccount.java) và [CreditAccount](../GiaiDoan1/challenge04/CreditAccount.java) | Chữ ký giống nhau không bảo đảm mọi nơi cùng hiểu tham số là tiền gốc hay tổng nợ | Vẽ bảng giá trị qua từng lần gọi, nhất là đúng hạn mức, thiếu 1 ₫ và dư 1 ₫ |
+| [TransferService](../GiaiDoan1/challenge04/TransferService.java) | Phép đánh giá ngắn mạch dừng bước tiếp theo khi kết quả sai. Nó không tự hoàn tác bước trước | Nêu trạng thái hai ví và lịch sử ở từng điểm lỗi. So sánh hỏng trong RAM với rollback khi dùng DB |
+| [AmlDetector](../GiaiDoan1/challenge04/AmlDetector.java) | Thuật toán yêu cầu dữ liệu đã sắp xếp. So sánh chính xác tổng số thực cần xem lại miền giá trị | Viết hợp đồng và thử đầu vào đảo thứ tự, số âm, giá trị lặp và số thập phân |
 
----
+## 2. Kiến thức bắt buộc phải dùng được
 
-## 1. TƯ DUY ĐỂ LINH HOẠT TRONG MỌI DOANH NGHIỆP (TECH-AGNOSTIC CORE)
+### Java, mô hình dữ liệu và kiểm thử
 
-Doanh nghiệp không trả tiền để bạn thuộc lòng cú pháp Java. Họ trả tiền để bạn **giải quyết bài toán nghiệp vụ ổn định, an toàn và bảo trì được**. Khi nắm chắc các khái niệm gốc rễ bên dưới, việc chuyển đổi giữa Java, Go, .NET hay Node.js chỉ là học cú pháp mới:
+- **Kiểu dữ liệu.** Với tiền, chuyển từ chuỗi hợp lệ hoặc đơn vị nguyên sang `BigDecimal`. Chốt scale, thời điểm làm tròn và quy tắc làm tròn. So sánh `1.0` với `1.00` bằng `equals` và `compareTo`, rồi thử làm khóa Map. Trong Wallet, chọn `NUMERIC(19,0)` cho VND và từ chối phần lẻ trước khi ghi. Lưu thời điểm bằng `Instant`, truyền `Clock` để test qua nửa đêm.
+- **API trong Java.** Bảo vệ bất biến ngay khi tạo object. Dùng enum cho trạng thái đóng, record cho dữ liệu giá trị, interface tại nơi cần thay thế hành vi. Record không làm một List lồng trong nó bất biến. Phân biệt `Optional` cho kết quả tìm kiếm với lỗi không thể đọc DB.
+- **Collections.** Chọn List cho thứ tự, Set kiểm tra trùng, Map tra theo ID, Deque cho hàng đợi, heap cho top-k. Giải thích bằng mẫu đọc/ghi và bộ nhớ. Tái hiện lỗi thay đổi thuộc tính tham gia `hashCode` sau khi đưa khóa vào Map. Tránh dùng kích thước bucket hay hệ số cấp phát của một JDK như cam kết API.
+- **Ngoại lệ.** Giữ nguyên nguyên nhân khi bọc lỗi. Phân biệt lỗi kiểm tra được lúc biên dịch với lỗi runtime. Người gọi cần biết có được thử lại không. Dùng `try-with-resources` khi sở hữu tài nguyên. Đóng connection của pool để trả lại pool.
+- **Đồng thời.** Phân biệt visibility và atomicity. Thử hai luồng cùng đọc số dư trước khi ghi. Chỉ thay Map bằng ConcurrentHashMap hoặc đánh dấu volatile không biến chuỗi kiểm tra rồi trừ tiền thành một giao dịch. Dùng barrier/latch, giới hạn thời gian chờ và thu lỗi từ mọi tác vụ. Không dùng sleep làm bằng chứng.
+- **Build và test.** Từ tuần 2, tạo module Maven Java 21 kèm Wrapper cho Windows và Linux, không đặt bài cũ vào module mới. Chốt phiên bản khi tạo. JUnit cho nghiệp vụ và test tham số. Mockito mô phỏng biên ngoài. Kiểm tra câu SQL, ràng buộc, rollback bằng PostgreSQL thật với DB test riêng. Ghi số test thực chạy, kiểm tra cả trường hợp báo thành công vì không tìm thấy test.
 
-| Khái niệm gốc rễ | Trong Java / Spring Boot | Tương đương ở Stack khác (Go / .NET / Node.js) |
-|------------------|--------------------------|-------------------------------------------------|
-| **Dependency Injection** | Constructor Injection, Spring IoC | .NET Built-in DI, NestJS Providers, Go interface wiring |
-| **Truy cập DB & Chống N+1** | Spring Data JPA, `JOIN FETCH`, HikariCP | EF Core `Include`, Prisma/TypeORM, Go `sqlx`/`pgx` pool |
-| **Transaction & Locking** | `@Transactional`, Isolation Level, `FOR UPDATE` | Bản chất nằm ở RDBMS (PostgreSQL/MySQL/Oracle) — giống hệt 100% |
-| **HTTP Lifecycle & Auth** | Servlet Filter / Spring Security / JWT RBAC | ASP.NET Middleware, Express/NestJS Guard, Gin/Echo Middleware |
-| **Async & Tách tải** | RabbitMQ / Kafka + Retry + DLQ | Dùng chung hạ tầng Broker — hoàn toàn độc lập ngôn ngữ |
-| **Đóng gói & Triển khai** | Maven + Dockerfile + GitHub Actions | `dotnet build` / `go build` / `npm build` + cùng quy trình Docker/CI |
+Tài liệu gốc — [String](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html) · [BigDecimal](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/math/BigDecimal.html).
 
----
+### PostgreSQL và Spring
 
-## 2. QUY TRÌNH GIT TEAMWORK CHUẨN DOANH NGHIỆP
+| Vấn đề hay bị hỏi | Cơ chế cần giải thích | Bằng chứng cần nộp |
+|---|---|---|
+| JOIN làm tăng tổng tiền | Một giao dịch có nhiều bút toán. Cộng tiền gốc sau JOIN sẽ lặp | Seed một giao dịch ba dòng, truy vấn sai và đúng cùng bảng kỳ vọng |
+| Truy vấn lịch sử chậm | So điều kiện lọc và thứ tự sắp xếp với thứ tự cột index. Khi đọc phần lớn bảng, quét tuần tự có thể hợp lý | `EXPLAIN (ANALYZE, BUFFERS)` trên SELECT với cùng dữ liệu trước/sau. Đọc actual rows, loops, sort và buffers |
+| Dirty read | PostgreSQL xử lý Read Uncommitted như Read Committed. Ở Repeatable Read, PostgreSQL cũng ngăn phantom read | Phiên A cập nhật chưa commit. Phiên B đọc trước và sau commit ở hai mức. Ghi thời điểm bắt đầu snapshot và kết quả. Không yêu cầu tạo dirty read trên PostgreSQL |
+| Hai giao dịch cùng hợp lệ riêng lẻ | Chọn khóa dòng theo thứ tự ID cố định, cập nhật có điều kiện hoặc version. Chỉ ra cách phát hiện thất bại và phạm vi thử lại | Thử hai chiều A→B, B→A và cùng nguồn. Đọc lại bằng connection mới. Không chỉ kiểm tra số phản hồi HTTP |
+| Có annotation nhưng không rollback | Ở chế độ proxy mặc định, gọi nội bộ không đi qua proxy để mở ranh giới mới. Nếu đã có transaction bên ngoài, nó vẫn có thể tồn tại. Mặc định RuntimeException và Error kích hoạt rollback, checked exception cần quy tắc phù hợp | So sánh gọi qua bean, gọi nội bộ và lỗi bị bắt mất. Kiểm tra DB sau khi phương thức đã kết thúc, tránh để transaction của test che lỗi |
+| N+1 và phân trang | Truy cập lazy trong vòng lặp có thể phát sinh thêm query. Thử projection, fetch plan hoặc lấy ID một trang rồi truy vấn chi tiết. Tránh nhân dòng khi fetch collection | Ghi số query cho trang 1 và 20 dòng, so ID và thứ tự khi timestamp trùng |
 
-Từ **Day 9** trở đi, không làm việc trực tiếp trên `main` cho các tính năng lớn. Rèn thói quen như đang ở trong team 10 người:
+Tài liệu gốc — [PostgreSQL isolation](https://www.postgresql.org/docs/current/transaction-iso.html) · [Spring proxy](https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html) · [Spring rollback](https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/rolling-back.html).
 
-### Đặt tên nhánh (Branch Naming)
-- Tính năng mới: `feat/day07-custom-exceptions` hoặc `feat/wallet-transfer-idempotency`
-- Sửa lỗi: `fix/jpa-n-plus-one-order-query`
-- Tái cấu trúc: `refactor/extract-payment-validator`
-- Tài liệu / cấu hình: `docs/add-erd-and-architecture`, `chore/setup-docker-compose`
+<a id="wallet"></a>
+## 3. Wallet • Hợp đồng dự án thực hành
 
-### Quy trình chuẩn 1 task
-1. Kéo code mới nhất về `main`: `git checkout main` → `git pull origin main`
-2. Tạo nhánh riêng: `git checkout -b feat/<ten-task>`
-3. Chia nhỏ commit theo logic (**Conventional Commits**): `feat(...)`, `fix(...)`, `test(...)`, `refactor(...)`, `docs(...)`
-4. Trước khi tạo Pull Request (PR), tự chạy toàn bộ test & kiểm tra `git diff` để xóa code thừa, log rác, biến chưa dùng
-5. Viết mô tả PR theo mẫu 3 dòng:
-   - **What:** Thay đổi gì?
-   - **Why:** Giải quyết bài toán / bug nào?
-   - **How tested:** Đã chạy test gì (Unit Test / Postman / Load Test)?
+Dự án mô phỏng với dữ liệu giả. Đây là bài tập nội bộ, không xử lý tiền thật. Làm một ứng dụng có các phần tách rõ trách nhiệm. Không cần tách microservice. Mục tiêu là **một giao dịch đúng từ đầu vào tới sổ cái**, kể cả khi mất phản hồi.
 
----
+### Phạm vi và quy ước
 
-## 3. KỸ NĂNG ĐỌC CODE CŨ & DEBUG BÀI BẢN
+- Một chủ có thể có nhiều ví. Mỗi ví có ID duy nhất, chủ, loại, số dư mở và số dư hiện hành. ID dài 1–64 ký tự ASCII chữ, số hoặc dấu gạch ngang. Ví phí do hệ thống quản lý, không cho người dùng chỉ định làm nguồn hay đích.
+- Chỉ chuyển giữa hai ví người dùng đang hoạt động có ID khác nhau. Tiền đầu vào là chuỗi 1–12 chữ số ASCII, không dấu, không số 0 đầu, giá trị từ 1 đến 999.999.999.999 ₫. Không tự ép số âm, số lẻ, ký pháp khoa học hay khoảng trắng. Chặn tràn khi tính và khi ghi cả hai phía.
+- Phí 1.000 ₫ mỗi giao dịch thành công. Không thấu chi. Số dư vừa bằng tiền gốc cộng phí thì được chuyển. Nguồn bị trừ tổng, đích nhận gốc, ví phí nhận phí. Tổng ba thay đổi bằng 0. Bản dự án không có thẻ tín dụng.
+- Mỗi giao dịch đã ghi sổ có đúng ba bút toán bất biến, một cho mỗi vai trò. Số dư hiện hành bằng số dư mở cộng tổng các bút toán có dấu. Giao dịch thất bại không để lại bút toán hay thay đổi số dư. Nhật ký lỗi vận hành tách khỏi sổ cái.
+- Từ tuần 13, khóa chống lặp theo cặp **danh tính đã xác thực và Idempotency-Key**. So sánh payload nghiệp vụ gồm nguồn, đích và gốc sau kiểm tra. Cùng khóa, cùng payload đã thành công trả lại ID và kết quả gốc. Cùng khóa đã thành công, khác payload trả 409. Người khác không được đọc kết quả cũ. Quyền phải kiểm tra lại khi phát lại.
+- Hai yêu cầu cùng khóa đang chạy chỉ được ghi sổ một lần. Yêu cầu đến sau có thể đợi có giới hạn hoặc nhận 409 kèm mã `IN_PROGRESS`. Gửi lại sau khi giao dịch đầu hoàn thành phải lấy được kết quả. Khóa đã thành công được lưu suốt bài tập, yêu cầu thất bại trước commit không chiếm khóa vĩnh viễn.
+- Dữ liệu tối thiểu gồm ví, giao dịch, bút toán và bản ghi chống lặp. Đặt khóa, ràng buộc và chỉ mục có lý do. Có thể lưu ghi nhận chống lặp cùng giao dịch. Nếu thử S13, tạo bảng yêu cầu thô riêng, không tháo ràng buộc khỏi hệ thống chính.
 
-Trong doanh nghiệp, **70–80% thời gian là đọc, hiểu và sửa code người khác viết**, không phải viết mới từ trang giấy trắng.
+### Dữ liệu chuẩn cho người review
 
-### Quy trình 5 bước khi gặp lỗi (CẤM đoán mò)
-1. **Đọc kỹ Stack Trace từ dòng `Caused by:` cuối cùng lên trên:** Tìm đúng file code *của mình* đầu tiên xuất hiện trong stack trace và số dòng chính xác.
-2. **Tái hiện lỗi ổn định (Reproduce):** Biết chính xác đầu vào nào gây ra lỗi. Nếu không tái hiện được = chưa thể chứng minh đã sửa xong.
-3. **Dùng Debugger của IntelliJ IDEA:** Đặt Breakpoint trước dòng lỗi, chạy Debug mode, soi giá trị từng biến (Evaluate Expression) thay vì rải `System.out.println`.
-4. **Kiểm tra giả thuyết gốc rễ:** Lỗi do dữ liệu `null`/biên? Do cấu hình? Do SQL/Transaction chưa commit? Do Race Condition giữa 2 luồng?
-5. **Viết 1 Test Case tái hiện lỗi đó trước khi sửa:** Test đỏ → Sửa code → Test xanh → Đảm bảo lỗi không bao giờ quay lại (Regression Test).
+Mỗi dòng dưới chạy từ trạng thái đầu **A = 101.000, B = 50.000, ví phí = 0**. Người gọi sở hữu A. Dòng gửi lại gồm cả lần gọi đầu thành công.
 
-### Cách đọc một codebase lạ trong 30 phút
-- Bắt đầu từ **điểm vào (Entry Point):** `Controller` / `Main` / `pom.xml` / `application.yml` / `docker-compose.yml`.
-- Đọc **DB Schema / Migration (`Flyway`)** trước để nắm bức tranh dữ liệu (Entity & quan hệ).
-- Bám theo **1 luồng nghiệp vụ duy nhất** từ Request → Controller → Service → Repository → Response, tự vẽ nhanh sơ đồ luồng ra giấy.
+| Ca | Kết quả mong đợi | A | B | Phí | Số bút toán mới |
+|---|---|---:|---:|---:|---:|
+| Chuyển 100.000 | 201 | 0 | 150.000 | 1.000 | 3 |
+| Chuyển 100.001 | 409 thiếu tiền | 101.000 | 50.000 | 0 | 0 |
+| Chuyển 0 hoặc về A | 400 | 101.000 | 50.000 | 0 | 0 |
+| Người khác dùng A làm nguồn | 403 | 101.000 | 50.000 | 0 | 0 |
+| Lỗi giả lập ngay sau ghi nợ | 500, rollback | 101.000 | 50.000 | 0 | 0 |
+| Gửi lại cùng khóa và 100.000 | 201 rồi 200, cùng ID | 0 | 150.000 | 1.000 | 3 |
+| Cùng khóa, đổi 100.000 thành 1 | 201 rồi 409 | 0 | 150.000 | 1.000 | 3 |
 
----
+**Kiểm thử cạnh tranh khác bộ trên.** Khởi tạo A = 505.000, B = 0, phí = 0. Cho 20 yêu cầu chuyển 100.000 cùng xuất phát với 20 khóa khác nhau, không lỗi hạ tầng. Cần đúng 5 thành công và 15 từ chối thiếu tiền. Sau cùng A = 0, B = 500.000, phí = 5.000, tổng 15 bút toán. Lặp lại trên dữ liệu mới. Đổi sang một khóa chung, chỉ một giao dịch được ghi.
 
-## 4. QUY TẮC 30 PHÚT & CÁCH ĐẶT CÂU HỎI CHUẨN KỸ SƯ
+### API, an toàn và vận hành
 
-Vào doanh nghiệp, **tự loay hoay cả ngày không báo** và **vừa gặp lỗi đã hỏi ngay không tự tìm** đều là điểm trừ nặng. Áp dụng **Quy tắc 30 phút**:
-- Tự đọc lỗi, đặt breakpoint, tra tài liệu gốc trong tối đa **30–45 phút**.
-- Nếu vẫn kẹt, hỏi Senior/Mentor theo đúng mẫu 4 ý (để người nghe hỗ trợ xong trong 3 phút):
-  1. **Mục tiêu:** Em đang làm chức năng X (link file/branch).
-  2. **Hiện tượng & Lỗi:** Kỳ vọng trả về A, nhưng thực tế trả về B (kèm đoạn stack trace/log ngắn nhất).
-  3. **Đã thử:** Em đã kiểm tra 1, 2, 3 (nêu rõ kết quả).
-  4. **Giả thuyết:** Em nghi nguyên nhân nằm ở Y — nhờ anh/chị gợi ý hướng kiểm tra tiếp theo.
+| Giao diện | Hợp đồng cần giữ |
+|---|---|
+| `POST /transfers` | DTO chỉ có nguồn, đích, tiền gốc. Máy chủ lấy chủ thể từ xác thực và tự tính phí. Bắt buộc header khóa chống lặp từ tuần 13 |
+| `GET /transfers/{id}` | Chủ ví tham gia hoặc người có quyền kiểm toán mới được đọc. Người ngoài và ID không có đều nhận 404. Ẩn dữ liệu không cần thiết |
+| `GET /wallets/{id}/entries` | Kiểm tra quyền từng ví, giới hạn kích thước trang, thứ tự ổn định theo thời điểm và ID. Cursor phải gắn đúng phạm vi |
+| Hợp đồng lỗi | Khách chưa xác thực nhận 401. Lỗi trả mã ổn định và mã truy vết, không trả stack trace, SQL, dữ liệu nhạy cảm. Kiểm thử từng vai trò cả chiều cho phép và từ chối |
 
-### Mẫu báo cáo Daily Standup (tối đa 60 giây)
-- **Hôm qua đã xong:** Hoàn thành API chuyển khoản + pass 6 Unit Test.
-- **Hôm nay sẽ làm:** Thêm `Idempotency-Key` bằng Redis và test 2 request gửi trùng.
-- **Đang vướng (Blocker):** Chưa chốt thời gian TTL lưu key trên Redis (cần confirm 24h hay 7 ngày).
+Dùng Spring Security, chọn một cơ chế xác thực được framework hỗ trợ. Giải thích cookie, CSRF, CORS theo cách client thực sự gửi thông tin đăng nhập. Nếu tự lưu mật khẩu phải dùng bộ mã hóa mật khẩu thích ứng được hỗ trợ. Không tự viết mật mã. SQL dùng tham số, tên cột sắp xếp phải thuộc danh sách cho phép. Kiểm tra đầu vào ở biên và bất biến ở tầng nghiệp vụ.
 
----
+Log theo mã truy vết, mã thao tác, thời gian, kết quả và độ trễ. Không ghi token, mật khẩu, nội dung request thô hay định danh nhạy cảm. Dùng dữ liệu mẫu và kiểm tra log cả khi lỗi. Đọc thêm [OWASP Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) và [OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html).
 
-## 5. CHECKLIST BẢO MẬT & TUÂN THỦ DỮ LIỆU (BỐI CẢNH VIỆT NAM 2026–2027)
+Thông báo ra ngoài chỉ thực hiện sau khi chốt dữ liệu. Đặt timeout kết nối và đọc, ngân sách retry, mã chống lặp và cách xử lý khi dịch vụ ngừng. Thử tiến trình dừng ngay sau commit. Nếu cần giao thông báo bền vững, giải thích việc ghi đồng thời sự kiện chờ gửi và giao dịch trong DB. Không mặc định broker tự giải quyết ghi trùng.
 
-Với **Luật Bảo vệ dữ liệu cá nhân (01/01/2026)**, **Nghị định 330/2026** và **Luật An ninh dữ liệu (01/07/2027)**, ứng viên Backend biết làm bảo mật cơ bản ngay từ cấp Intern có lợi thế rõ rệt ở khối Ngân hàng, Fintech và TMĐT:
+## 4. Bàn giao ticket
 
-- [ ] **Không hardcode bí mật:** API key, DB password, JWT secret bắt buộc nạp từ biến môi trường (`.env` nằm trong `.gitignore`), không bao giờ commit lên Git.
-- [ ] **Chống SQL Injection:** 100% dùng `PreparedStatement` hoặc parameterized query trong JPA; không nối chuỗi SQL từ input người dùng.
-- [ ] **Xác thực & Phân quyền chặt (Broken Access Control):** Không chỉ kiểm tra *đã đăng nhập chưa* (Authentication), mà phải kiểm tra *user A có quyền xem/sửa tài nguyên của user B không* (Authorization / IDOR check).
-- [ ] **Bảo vệ dữ liệu cá nhân (PII Masking):** Không in mật khẩu, token, số CCCD, số tài khoản, số điện thoại thô ra file log (`SLF4J`). Viết hàm mask (ví dụ: `098***1234`).
-- [ ] **Truy vết hành động nhạy cảm (Audit Log):** Mọi thao tác đổi mật khẩu, chuyển tiền, thay đổi quyền hạn phải lưu lại `actorId`, `action`, `timestamp`, `ip`, `status`.
-- [ ] **Validate đầu vào & Rate Limiting:** Chặn dữ liệu âm/rỗng/quá dài bằng Bean Validation ngay tại tầng DTO; giới hạn tần suất gọi các endpoint nhạy cảm (`/login`, `/otp`, `/transfer`).
+1. **Đọc trong 30 phút.** Mở README, build, migration và test. Theo một luồng từ điểm vào đến thay đổi dữ liệu. Vẽ sequence khi có từ hai bên ghi hoặc có retry.
+2. **Tái hiện.** Ghi input giả nhỏ nhất và khác biệt mong đợi/thực tế. Đọc chuỗi nguyên nhân và frame đầu tiên liên quan tới code của mình. Dùng breakpoint hoặc log có phạm vi. Chạy test đỏ trên bản gốc.
+3. **Sửa và review.** Kiểm tra `git status --short`, `git diff`, `git diff --cached` và diff với nhánh gốc. Xử lý xung đột trên nhánh tập, chạy lại test. Không đưa bí mật vào Git, kể cả dữ liệu seed.
+4. **Chạy lại.** Từ khi có Wrapper, tại thư mục dự án dùng `.\mvnw.cmd verify` trên Windows hoặc `./mvnw verify` trên Linux. Từ E3, chuẩn đầu ra là `docker compose up --build` dựng app và PostgreSQL. Phải có hướng dẫn biến môi trường, health, dữ liệu mẫu và smoke test. Đây là yêu cầu tương lai, repo hiện tại chưa có module này.
+5. **Điều tra vận hành.** Kiểm tra bằng `docker compose ps`, `docker compose logs --tail 100` và `curl -i` trên môi trường thực hành. Phân biệt sai URL, cấu hình, cổng bận, DB chưa sẵn sàng và lỗi nghiệp vụ. Nêu cách quay lại phiên bản tương thích với schema mà không xóa dữ liệu.
 
----
+### Mẫu PR bằng tiếng Anh
 
-## 6. QUY TẮC DÙNG AI THỰC CHIẾN TRONG DOANH NGHIỆP
+```text
+Problem and acceptance criteria
+Observed failure and smallest reproduction
+Change, rejected alternative and trade-off
+Tests, exact commands, expected and actual results
+Data impact, monitoring and rollback
+Remaining risk and reviewer question
+```
 
-| Nên dùng AI để tăng tốc | Tuyệt đối CẤM |
-|------------------------|---------------|
-| Giải thích mã lỗi / khái niệm lạ sau khi đã tự đọc tài liệu gốc | Paste mật khẩu, JWT secret, dữ liệu khách hàng thật, source code nội bộ công ty lên AI công cộng |
-| Gợi ý thêm test case biên (null, overflow, concurrency, timezone) | Chấp nhận code AI sinh ra khi chưa đọc hiểu từng dòng và chưa chạy kiểm thử |
-| Nhờ AI đóng vai Senior Review Pull Request (tìm bug logic, N+1, lỗ hổng bảo mật) | Dùng AI giải hộ bài luyện DSA/SQL (làm mất năng lực pass vòng Live-coding / Online Assessment) |
-| Chuẩn hóa tài liệu OpenAPI / README tiếng Anh rõ nghĩa | Phụ thuộc AI đến mức không tự cấu trúc được class, câu query SQL hay luồng debug |
-
----
-
-## 7. NHỊP KỶ LUẬT ĐƯỜNG DÀI — VƯỢT NẮNG THẮNG MƯA (NO-ZERO-DAY)
-
-> **Nguyên tắc:** Giữ chuỗi đều quan trọng hơn bùng nổ ngắn hạn rồi nghỉ 1 tháng.
-
-### Hai chế độ vận hành hằng ngày
-1. **Chế độ Tiêu Chuẩn (4–5 giờ/ngày — áp dụng ≥ 5–6 ngày/tuần):**
-   - `45p` DSA / SQL (code tay, không AI)
-   - `2h15p` Học kiến thức lõi & xây trực tiếp vào Project
-   - `1h` Viết Unit Test, Debug, Review diff & Git Commit
-   - `30p` Ghi chú câu hỏi *"Tại sao?"* + Đọc tài liệu tiếng Anh chính chủ
-2. **Chế độ Sàn Tối Thiểu — Minimum Viable Day (45 phút — chỉ dùng ngày ốm/thi/bận đột xuất theo Điều 1):**
-   - Giải 1 bài SQL/DSA Easy **HOẶC** đọc hiểu & sửa 1 bug nhỏ trong project
-   - Đẩy tối thiểu 1 commit ghi chú tiến độ để **không đứt chuỗi quá 48 giờ**
-
-### Tự rà soát cuối mỗi Chủ Nhật (15 phút)
-1. Tuần này đã giữ được chuỗi học bao nhiêu ngày? Nếu hụt, nguyên nhân gốc là gì (ngủ muộn, sa đà lý thuyết, bị kẹt bug không áp dụng quy tắc 30 phút)?
-2. Code tuần này có chạy kèm test và giải thích được không cần nhìn tài liệu không?
-3. Đã tiến gần hơn tới Checkpoint giai đoạn hiện tại bao nhiêu phần trăm?
+**Ví dụ báo lỗi cho nhóm** — “Với A có 101.000 ₫, chuyển 100.000 ₫ bị từ chối. T1 qua, T6 trượt. Em đã xác nhận tiền đầu vào đúng ở service. Em sẽ kiểm tra giá trị truyền qua hai lần gọi kiểm tra hạn mức và bổ sung test thiếu 1 ₫.”
