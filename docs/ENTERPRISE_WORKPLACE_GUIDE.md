@@ -1,6 +1,6 @@
 # 🏢 SỔ TAY THỰC CHIẾN MÔI TRƯỜNG DOANH NGHIỆP (ENTERPRISE WORKPLACE GUIDE)
 
-> **Tài liệu bổ trợ cho:** [README.md](../README.md) (Hiến pháp v3.0 — Enterprise Core Edition)  
+> **Tài liệu bổ trợ cho:** [README.md](../README.md) (Hiến pháp v3.1 — Iron Discipline Edition)  
 > **Mục tiêu:** Thu hẹp khoảng cách từ *“sinh viên biết viết code chạy được”* sang *“kỹ sư Intern/Fresher hòa nhập nhanh, làm việc kỷ luật và linh hoạt trong mọi đội nhóm kỹ thuật”*.
 
 ---
@@ -111,7 +111,7 @@ Với **Luật Bảo vệ dữ liệu cá nhân (01/01/2026)**, **Nghị định
    - `2h15p` Học kiến thức lõi & xây trực tiếp vào Project
    - `1h` Viết Unit Test, Debug, Review diff & Git Commit
    - `30p` Ghi chú câu hỏi *"Tại sao?"* + Đọc tài liệu tiếng Anh chính chủ
-2. **Chế độ Sàn Tối Thiểu — Minimum Viable Day (30–45 phút — chỉ dùng ngày ốm/thi/bận đột xuất):**
+2. **Chế độ Sàn Tối Thiểu — Minimum Viable Day (45 phút — chỉ dùng ngày ốm/thi/bận đột xuất theo Điều 1):**
    - Giải 1 bài SQL/DSA Easy **HOẶC** đọc hiểu & sửa 1 bug nhỏ trong project
    - Đẩy tối thiểu 1 commit ghi chú tiến độ để **không đứt chuỗi quá 48 giờ**
 

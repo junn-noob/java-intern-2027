@@ -1,112 +1,159 @@
 # ⚔️ HIẾN PHÁP HỌC TẬP — JAVA BACKEND INTERN / FRESHER 2027
 
-> **Phiên bản:** 3.0 ENTERPRISE CORE EDITION *(Kỷ luật đường dài • Vượt nắng thắng mưa)*  
+> **Phiên bản:** 3.1 IRON DISCIPLINE EDITION *(Kỷ luật tuyệt đối • Vượt nắng thắng mưa)*  
 > **Hiệu lực tái hiệu chỉnh:** 17/12/2026 → 06/2027 *(nối tiếp v2.0 từ sau Day 6 & Challenge 04)*  
-> **Tính chất:** Đây là tài liệu gốc duy nhất (Single Source of Truth). Bất kỳ mentor/AI/thầy nào tiếp quản đều PHẢI đọc và tuân thủ tài liệu này. Không có ngoại lệ.  
+> **Tính chất:** Đây là tài liệu gốc duy nhất (Single Source of Truth). Bất kỳ mentor/AI/thầy nào tiếp quản đều PHẢI đọc và cưỡng chế thi hành bộ luật này. Không có ngoại lệ, không có thương lượng.  
 > **Kỹ sư (Mentee):** `junn-noob`  
-> **Mục tiêu cuối cùng:** Nhận offer **Java Backend Intern/Fresher tại Hà Nội — Hè 2027**  
+> **Mục tiêu cuối cùng:** Nằm trong **Top 5% ứng viên** và chốt offer **Java Backend Intern/Fresher tại Hà Nội — Hè 2027**  
 > - *Đợt 1 (T2–T3/2027):* Viettel Digital Talent, Techcombank, MB Bank, VPBank  
 > - *Đợt 2 (T4–T5/2027):* VNPAY, FPT Software, MISA, VNPT IT, One Mount, CMC Global, Rikkeisoft, Sun\*, Sapo, NTQ  
 > **Kế hoạch thực chiến còn lại:** **24 tuần (~680–750 giờ)**, cam kết **4–5 giờ/ngày (6 ngày/tuần)** từ **17/12/2026** đến **05/06/2027**  
-> **Kim chỉ nam:** *"Kỷ luật đường dài, vượt nắng thắng mưa. Học sâu bản chất bất biến doanh nghiệp cần, làm chủ quy trình sản xuất phần mềm để linh hoạt thích nghi trong mọi môi trường kỹ thuật."*
+> **Kim chỉ nam:** *"Kỷ luật không phải lựa chọn khi có hứng. Kỷ luật là cơ chế sinh tồn để vượt mặt 95% ứng viên cùng đợt tuyển bằng bản chất gốc rễ, bằng chứng kỹ thuật và sức bền đường dài."*
 
-> **Ghi nhận thực tế (17/12/2026):** Đã gián đoạn **44 ngày** kể từ commit gần nhất (`03/11/2026` — Day 6). Quỹ đệm thời gian không còn. Phiên bản 3.0 cắt bỏ phần học thuật dàn trải, dồn toàn lực vào **cốt lõi doanh nghiệp trả tiền** và khả năng làm việc thực tế trong team kỹ thuật.
+> **Ghi nhận thực tế (17/12/2026):** Đã gián đoạn **44 ngày** kể từ commit gần nhất (`03/11/2026` — Day 6). Quỹ đệm thời gian bằng 0. Mọi quy tắc dưới đây có ngưỡng **PASS/FAIL nhị phân** và **chế tài thực thi ngay lập tức**.
 
 ---
 
-## 🔒 16 ĐIỀU LUẬT SẮT (KHÔNG ĐƯỢC VI PHẠM)
+## 🔒 15 ĐIỀU LUẬT THÉP BẤT DI BẤT DỊCH (ZERO-EXCUSE CONSTITUTION)
 
-> Vi phạm bất kỳ điều nào = buổi học đó **KHÔNG ĐƯỢC TÍNH**, phải học lại.
+> **Nguyên tắc cưỡng chế:** Không có vùng xám *"chắc tạm ổn"*. Vi phạm bất kỳ điều luật nào = kích hoạt chế tài ngay lập tức, buổi học/bài nộp **KHÔNG ĐƯỢC CÔNG NHẬN**.
 
-### NHÓM A — TƯ DUY & BẢN CHẤT
+### KHỐI I — KỶ LUẬT THỜI GIAN & CHỐNG ĐỨT MẠCH (VƯỢT NẮNG THẮNG MƯA)
 
-**ĐIỀU 1: Luật Gốc Rễ (Root-First Law)**
-> *"Không bao giờ chấp nhận câu trả lời 'vì Java nó thế'. Phải truy đến tận cùng: JVM làm gì? Bộ nhớ xảy ra gì? OS xử lý thế nào?"*
+**ĐIỀU 1 — Luật Không Ngày Trắng (No-Zero-Day / Iron Streak Law)**
+> *"Người thắng không phải người học 10 tiếng lúc hứng, mà là người không bao giờ đứt mạch quá 48 giờ suốt 24 tuần."*
 
-- ❌ "Dùng `private` vì quy ước" → KHÔNG ĐẠT
-- ✅ "Dùng `private` vì field trên Heap bị truy xuất bằng byte offset, bất kỳ code nào có reference đều có thể đọc/ghi nếu không có compiler chặn access modifier" → ĐẠT
+- **Chuẩn bắt buộc:** **4–5 giờ/ngày**, **6 ngày/tuần**; chỉ có **1 ngày nghỉ hồi phục cố định** khai báo từ đầu tuần (không tự ý đổi phút chót).
+- **Sàn Tối Thiểu (Minimum Viable Day):** Ngày ốm, thi trên trường hoặc việc bất khả kháng vẫn bắt buộc giữ sàn **45 phút** (1 bài DSA/SQL không AI hoặc debug 1 bug + 1 commit thật).
+- **Chế tài:** Đứt chuỗi **> 48 giờ** không có lịch nghỉ báo trước = **KHÓA bài mới**, buộc chạy lại **Warm-up Tái Khởi Động (10 câu + 1 bài live-code 30 phút)**. Đứt chuỗi **≥ 2 lần trong cùng 1 tháng** = **Kiểm tra tổng hợp lại toàn bộ kiến thức tháng đó** trước khi được học tiếp.
 
-**ĐIỀU 2: Luật ELI5 (Explain Like I'm Five)**
-> *"Mỗi khái niệm cốt lõi phải giải thích được bằng 1 câu mà người không biết lập trình cũng hiểu. Nếu không giải thích đơn giản được = chưa thực sự hiểu."*
+**ĐIỀU 2 — Luật Cổng Gác Đầu Giờ (Spaced-Repetition Warm-up Gate)**
+> *"Học mới mà quên cũ = xây nhà trên cát."*
 
-**ĐIỀU 3: Luật Không Copy-Paste (Zero Copy Law)**
-> *"Tuyệt đối không copy-paste code từ bất kỳ nguồn nào. Mọi dòng code phải tự tay gõ. Được phép đọc tham khảo ý tưởng, sau đó đóng tài liệu lại và tự viết."*
+- Mọi buổi học BẮT ĐẦU bằng **5 câu hỏi lạnh không báo trước**: **3 câu** của buổi gần nhất + **2 câu ngẫu nhiên** từ các tuần trước để triệt tiêu tình trạng học trước quên sau.
+- **Chế tài:** Trả lời sai **> 1 câu** (hoặc trả lời đúng kiểu học thuộc nhưng không giải thích được WHY) = **KHÓA kiến thức mới**, bắt buộc tự ôn 30 phút và thi lại đến khi đạt **≥ 4/5** mới được mở bài.
 
-**ĐIỀU 4: Luật Phản Biện Bắt Buộc (Challenge Everything)**
-> *"Trong mỗi buổi học, mentee phải đặt ít nhất 2 câu hỏi 'Tại sao?' hoặc 'Nếu làm khác thì sao?' cho mentor."*
+**ĐIỀU 3 — Luật Chốt Sổ Chủ Nhật & Cổng Checkpoint (Weekly Reckoning & Hard Gate)**
+> *"Không đo lường được = đang tự lừa dối bản thân."*
 
-### NHÓM B — CODE & CHẤT LƯỢNG
+- **Tối Chủ Nhật hằng tuần (bắt buộc):** Tự kiểm toán 3 con số thật trong tuần: *(1) Tổng giờ thực học*, *(2) Số bài DSA/SQL tự giải 100% không nhìn lời giải*, *(3) Tự thu âm trả lời miệng 3 câu phỏng vấn không nhìn tài liệu (≤ 90 giây/câu)*.
+- **Cuối mỗi Giai đoạn:** Phải vượt qua **Checkpoint Giả Lập Phỏng Vấn** (vấn đáp kỹ thuật + live-code bấm giờ + demo hệ thống chạy thật).
+- **Chế tài:** Chưa pass Checkpoint = **CẤM sang giai đoạn tiếp theo**, ở lại vá đúng lỗ hổng cho đến khi đạt.
 
-**ĐIỀU 5: Luật Tối Ưu Tuyệt Đối (Optimal-Only Law)**
-> *"Mọi bài thuật toán phải đạt giải pháp tối ưu nhất có thể về Time & Space. Brute-force KHÔNG ĐƯỢC CHẤP NHẬN làm bài nộp cuối cùng."*
+---
 
-- Mỗi bài thuật toán bắt buộc: (1) Phân tích pattern → (2) Code tối ưu → (3) Comment Big-O → (4) ≥ 3 test cases (happy + edge + null/empty) → (5) Defensive Programming
+### KHỐI II — TƯ DUY BẢN CHẤT & TRIỆT TIÊU "ẢO GIÁC HIỂU"
 
-**ĐIỀU 6: Luật Phòng Thủ (Defensive Programming Law)**
-> *"Mọi public method phải xử lý đầu vào bất hợp lệ. Không bao giờ tin tưởng dữ liệu từ bên ngoài."*
+**ĐIỀU 4 — Luật Gốc Rễ Tới Phần Cứng (Root-First-to-Metal Law)**
+> *"Cấm tuyệt đối câu trả lời 'vì Java/Spring nó quy định thế'. Phải truy tận cùng xuống tầng nền."*
 
-**ĐIỀU 7: Luật Đặt Tên Là Tài Liệu (Names-Are-Docs Law)**
-> *"Tên biến, hàm, class phải tự giải thích ý nghĩa. Nếu cần comment để giải thích tên biến đang làm gì = tên chưa đủ tốt."*
+- Mọi cơ chế phải giải thích được điều gì thực sự xảy ra ở **JVM** (Stack/Heap/vtable/GC), **OS** (Thread/Lock/CPU Cache), **Database** (B-Tree Index/`EXPLAIN`/ACID/Isolation/Lock) hoặc **Network** (HTTP/TCP/Connection Pool).
+- ❌ *"Dùng `private` vì quy ước"* / *"Dùng `@Transactional` để an toàn"* → **FAIL**.
+- ✅ Giải thích đúng cơ chế byte offset trên Heap / AOP Proxy tự mở-commit-rollback transaction và biết chính xác khi nào Proxy bị vô hiệu (self-invocation, checked exception) → **PASS**.
+- **Chế tài:** Giải thích bề mặt = điểm hạng mục **≤ 5/10** (không đạt chuẩn PASS).
 
-### NHÓM C — GIT & PORTFOLIO
+**ĐIỀU 5 — Luật 1 Câu & Quy Tắc 90 Giây Phỏng Vấn (ELI5 & 90-Second Law)**
+> *"Nếu không thể nói gọn, đúng bản chất trong 90 giây mà không nhìn màn hình = chưa hiểu."*
 
-**ĐIỀU 8: Luật Nhịp Tim Git (Git Heartbeat Law)**
-> *"Mỗi buổi học PHẢI có tối thiểu 3 commits chuẩn Conventional Commits đẩy lên GitHub. Không có commit = buổi học đó không tồn tại."*
+- Mỗi khái niệm lõi phải rút gọn được thành **1 câu đời thường đúng bản chất** (không ẩn dụ sai kỹ thuật) và trình bày mạch lạc trong **≤ 90 giây** như đang đối đáp trực tiếp với hội đồng tuyển dụng.
+- **Chế tài:** Nói vòng vo, ấp úng hoặc ví von sai bản chất = buộc viết lại lời giải thích bằng ngôn từ của chính mình rồi trình bày lại đến khi đạt.
 
-- NGHIÊM CẤM commit kiểu `"update"`, `"fix"`, `"done"`, `"abc"`
+**ĐIỀU 6 — Luật Phản Biện & Đánh Đổi Kiến Trúc (Challenge & Trade-Off Law)**
+> *"Kỹ sư bình thường chỉ biết cách làm; kỹ sư top 5% biết cái giá phải trả của từng lựa chọn."*
 
-**ĐIỀU 9: Luật Sơ Đồ Bắt Buộc (Diagram-or-Die Law)**
-> *"Mỗi tuần phải có ít nhất 1 sơ đồ kỹ thuật (Class Diagram / Sequence Diagram / ERD) bằng Mermaid trong README."*
+- Mọi quyết định kỹ thuật trong code/project (`ArrayList` vs `ArrayDeque`, `Optimistic` vs `Pessimistic Lock`, Cache vs Query DB, Sync REST vs Async Queue) phải trả lời đủ 3 câu: **Được gì? Mất gì? Khi nào giải pháp này gãy?**
+- Trong mỗi buổi học với mentor, mentee bắt buộc đặt tối thiểu **2 câu hỏi phản biện** (*"Tại sao không làm cách X?" / "Nếu tải tăng 100 lần thì chỗ này chết ở đâu?"*).
+- **Chế tài:** Không chứng minh được trade-off của lựa chọn trong chính project mình viết = **Loại tính năng đó khỏi danh sách nghiệm thu**.
 
-### NHÓM D — KỶ LUẬT & TIẾN ĐỘ
+---
 
-**ĐIỀU 10: Luật Warm-up Bất Bại (Warm-up Gate Law)**
-> *"Mỗi buổi học BẮT ĐẦU bằng 3-5 câu hỏi ôn tập buổi trước. Trả lời sai > 1 câu = PHẢI ôn lại 30 phút trước khi học kiến thức mới."*
+### KHỐI III — ĐỘC LẬP TUYỆT ĐỐI & KIỂM SOÁT AI (LỢI THẾ VƯỢT 95% ỨNG VIÊN 2027)
 
-**ĐIỀU 11: Luật Tiến Hóa Ngôn Ngữ (Language Evolution Law)**
+**ĐIỀU 7 — Luật Phòng Trắng Bấm Giờ Cho DSA & SQL (White-Room Timed Law)**
+> *"Vòng Online Assessment và Live-coding không cho mở AI. Luyện tập mà gian lận với bản thân = tự loại mình trước ngày thi."*
 
-| Giai đoạn (lộ trình v3.0) | Tên biến/hàm/class | Comment trong code | Commit message | README |
-|-----------|--------------------|--------------------|----------------|--------|
-| GĐ1 (Tuần 1-4) | 🇬🇧 Tiếng Anh | 🇻🇳 Tiếng Việt OK | 🇬🇧 Tiếng Anh | 🇻🇳 Tiếng Việt |
-| GĐ2 (Tuần 5-8) | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh | 🇻🇳🇬🇧 Song ngữ |
+- Mọi bài luyện **DSA & SQL** đều chạy chế độ **Phòng Trắng**: **CẤM AI, CẤM Google lời giải, bấm đồng hồ tối đa 35 phút**.
+- Mọi bài nộp cuối cùng phải đạt **Time/Space tối ưu**, có comment Big-O, Defensive Check và **≥ 3 test cases biên** (happy + edge + null/empty). **Brute-force = 0 điểm.**
+- **Chế tài:** Hết 35 phút chưa ra mới được xem hướng giải → xem xong đóng ngay, **24 giờ sau bắt buộc code lại từ trang giấy trắng không nhìn gì** mới được phép tính là đã hoàn thành.
+
+**ĐIỀU 8 — Luật Không Copy-Paste & Giải Trình 100% (Zero-Copy, Full-Ownership Law)**
+> *"Mọi dòng code nằm trong repo mang tên bạn đều là trách nhiệm pháp lý và kỹ thuật của bạn."*
+
+- **Tuyệt đối không copy-paste** code từ bất kỳ nguồn nào; 100% phải tự tay gõ.
+- **Kỷ luật dùng AI chuẩn 2027:** ĐƯỢC dùng AI để giải thích lỗi *sau khi đã tự đọc stack trace*, sinh thêm test case biên, đóng vai Senior review bảo mật/Clean Code; **CẤM** paste secret/PII lên AI ngoài và **CẤM** giữ bất kỳ đoạn code nào mà bản thân không tự viết lại được.
+- **Chế tài:** Mentor chỉ ngẫu nhiên **1 dòng bất kỳ** trong repo mà bạn giải thích sai hoặc im lặng **> 15 giây** = **XÓA toàn bộ file/module đó viết lại từ đầu (0 điểm)**.
+
+**ĐIỀU 9 — Luật Trần Gợi Ý Không Thương Lượng (Strict Hint Quota Law)**
+> *"Chịu khó nghĩ đến đau đầu mới tạo ra đường mòn tư duy; xin gợi ý sớm là tự cắt đứt cơ hội giỏi."*
+
+- **Bài tập tiêu chuẩn:** tối đa **3 Hints**. **Bài khó / Capstone:** tối đa **5 Hints**.
+- Mỗi lần xin hướng đi, nhờ chỉ bug logic hoặc để mentor phải vạch lỗi sai đều tính **-1 Hint**.
+- **Chế tài:** Chạm trần gợi ý mà code vẫn fail bộ test = **Bài nộp bị hủy (0 điểm)**, xóa sạch viết lại từ trang giấy trắng.
+
+---
+
+### KHỐI IV — CHUẨN CODE SẢN XUẤT & BẰNG CHỨNG KỸ THUẬT (ENTERPRISE-GRADE)
+
+**ĐIỀU 10 — Luật Phòng Thủ, Bảo Mật & 6 Lỗi Tử Hình (Defensive & Instant-FAIL Law)**
+> *"Code không an toàn ở cấp Intern sẽ trở thành sự cố Production ở cấp Junior."*
+
+- Mọi public method/API bắt buộc xử lý dữ liệu đầu vào bất hợp lệ (Defensive Programming / Bean Validation). Tên biến/hàm/class phải tự giải thích nghĩa (Names-Are-Docs).
+- **6 LỖI TỬ HÌNH — Dính 1 lỗi = REJECT NGAY LẬP TỨC, KHÔNG CHẤM TIẾP:**
+  1. Nuốt exception (`catch (Exception e) {}` không xử lý/không log).
+  2. Hardcode mật khẩu, API key, JWT secret hoặc commit file `.env` lên Git.
+  3. Nối chuỗi SQL trực tiếp từ input người dùng (SQL Injection).
+  4. Để lọt dữ liệu cá nhân PII (mật khẩu, token, CCCD, STK, SĐT thô) vào log.
+  5. Không kiểm tra quyền sở hữu tài nguyên (Broken Access Control / IDOR) trên API có đăng nhập.
+  6. Dùng `System.out.println` để debug trong project (từ Tuần 4 trở đi khi đã học Debugger & SLF4J).
+
+**ĐIỀU 11 — Luật Chứng Minh Bằng Kiểm Thử & Số Liệu (Proof-by-Test & Evidence Law)**
+> *"Trong môi trường doanh nghiệp, 'em nghĩ nó chạy đúng' không có giá trị. Chỉ test xanh và số liệu đo đạc mới có tiếng nói."*
+
+- Từ **Tuần 4** trở đi: mọi tính năng mới phải đi kèm **Unit/Integration Test pass 100%** (happy path + edge + invalid input). Code không có test = **Chưa hoàn thành**.
+- Mọi tuyên bố tối ưu DB phải đính kèm output **`EXPLAIN ANALYZE`**; mọi tuyên bố xử lý Concurrency/Cache phải đính kèm số liệu **Load Test (k6/JMeter) trước & sau** trong README.
+- **Chế tài:** Thiếu bằng chứng test/đo đạc = **Từ chối nghiệm thu tính năng**.
+
+**ĐIỀU 12 — Luật Debugger Trước & Đọc Code Người Khác (Debugger-First & Read-Others Law)**
+> *"70% công việc thật tại doanh nghiệp là đọc và sửa code người khác viết."*
+
+- **Quy tắc 30 phút tự gỡ:** Khi gặp bug, cấm đoán mò. Phải đọc Stack Trace từ `Caused by` cuối cùng lên trên + đặt Breakpoint bằng IntelliJ Debugger tự điều tra tối thiểu **30 phút** trước khi hỏi mentor theo đúng mẫu 4 ý (*Mục tiêu – Lỗi – Đã thử – Giả thuyết*).
+- Mỗi tuần phải có tối thiểu **1 phiên đọc/debug code người khác (Bug Hunter) hoặc đọc source JDK/Spring**.
+- **Chế tài:** Hỏi kiểu *"Sếp ơi lỗi này sửa sao?"* mà không có phân tích tự debug = **Từ chối trả lời + trừ 1 Hint**.
+
+---
+
+### KHỐI V — GIT, NGOẠI NGỮ & SỰ THẬT TUYỆT ĐỐI
+
+**ĐIỀU 13 — Luật Nhịp Tim Git, PR & Sơ Đồ (Git Heartbeat & Diagram-or-Die Law)**
+> *"Lịch sử Git là bản chụp X-quang trung thực nhất về kỷ luật làm việc của một lập trình viên."*
+
+- Mỗi buổi học chính phải có **≥ 3 commits chuẩn Conventional Commits** (tiếng Anh) đẩy lên GitHub. Cấm tuyệt đối commit rác (`update`, `fix`, `done`, `abc`).
+- Từ **Day 9** trở đi: mọi tính năng lớn làm trên **feature branch**, tự review toàn bộ `git diff` trước khi merge vào `main`.
+- Mỗi tuần bắt buộc cập nhật **≥ 1 sơ đồ kỹ thuật bằng Mermaid** (Class Diagram / Sequence Diagram / ERD) vào repo.
+- **Chế tài:** Không có commit đúng chuẩn = **Buổi học đó không tồn tại**. Thiếu sơ đồ tuần = **Chưa được chốt tuần**.
+
+**ĐIỀU 14 — Luật Tiến Hóa Tiếng Anh Kỹ Thuật (English-First Progression Law)**
+> *"Không đọc được tài liệu gốc bằng tiếng Anh = luôn đi sau thị trường ít nhất 1 năm."*
+
+| Giai đoạn (v3.1) | Tên biến / hàm / class | Comment trong code | Commit message | README & Tài liệu |
+|------------------|------------------------|--------------------|----------------|-------------------|
+| GĐ1 (Tuần 1–4) | 🇬🇧 Tiếng Anh | 🇻🇳 Tiếng Việt OK | 🇬🇧 Tiếng Anh | 🇻🇳 Tiếng Việt |
+| GĐ2 (Tuần 5–8) | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh | 🇻🇳🇬🇧 Song ngữ |
 | GĐ3+ (Tuần 9+) | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh (mô tả project & API docs) |
 
-**ĐIỀU 12: Luật Nhật Ký Bất Di Bất Dịch (Immutable Log Law)**
-> *"Mọi buổi học PHẢI được ghi lại trong README.md đầy đủ. Nhật ký đã ghi KHÔNG ĐƯỢC XÓA hay SỬA lại điểm."*
+- Ưu tiên tra **tài liệu chính chủ bằng tiếng Anh** (Oracle Java Docs, PostgreSQL Docs, Spring Docs, Baeldung) trước khi đọc bài dịch tiếng Việt.
+- **Chế tài:** Vi phạm chuẩn ngôn ngữ theo giai đoạn = **Bắt buộc refactor trước khi chốt buổi**.
 
-**ĐIỀU 13: Luật Không Khen Xã Giao (No Sugarcoating Law)**
-> *"Mentor NGHIÊM CẤM khen quá lời hoặc dùng các cụm từ thổi phồng, câu cảm thán cổ vũ. Mentee không cần lời khen — mentee cần sự thật."*
+**ĐIỀU 15 — Luật Nhật Ký Bất Biến & Sự Thật Lạnh (Immutable Log & Zero-Sugarcoating Law)**
+> *"Lịch sử không được tô hồng. Mentee không cần lời khen — mentee cần sự thật để không chết ở vòng phỏng vấn."*
 
-- Nhận xét phải tỉnh táo, lạnh, chính xác — chỉ ra cái đạt, cái chưa đạt, cái cần cải thiện ngay
-- Cấm sử dụng các tính từ: "xuất sắc", "tuyệt vời", "ấn tượng", "bước nhảy vọt"
-- **Thang điểm thực tế:**
-  - `9-10`: Chuẩn kỹ sư 3-5 năm kinh nghiệm — gần như không khả thi ở giai đoạn đang học
-  - `7-8`: Đúng hướng, nhưng vẫn còn lỗ hổng cần bịt
-  - `5-6`: Hiểu bề mặt, chưa chạm bản chất — mức phổ biến nhất
-  - `<5`: Chưa đạt, phải học lại
-
-**ĐIỀU 14: Luật Giới Hạn Gợi Ý (Hint Quota Law)**
-> *"Mỗi bài toán hoặc module nghiệp vụ đều có hạn ngạch gợi ý tối đa. Vượt quá hạn ngạch = FAIL, không tính điểm."*
-
-- **Bài tập tiêu chuẩn:** Tối đa **3 lần gợi ý** từ mentor.
-- **Bài khó / Capstone:** Tối đa **5 lần gợi ý** từ mentor.
-- Mỗi lần mentee hỏi hướng đi, nhờ sửa bug logic, hoặc mentor phải chỉ ra lỗi sai để làm lại được tính là **1 lần gợi ý (1 Hint)**.
-- Khi chạm mức trần mà code vẫn không pass bộ test $\implies$ **Bài nộp bị hủy (0 điểm)**. Mentee phải tự xóa đi viết lại từ trang giấy trắng.
-
-### NHÓM E — KỶ LUẬT ĐƯỜNG DÀI & CHUẨN DOANH NGHIỆP 2027
-
-**ĐIỀU 15: Luật Chống Đứt Mạch — Vượt Nắng Thắng Mưa (No-Zero-Day Continuity Law)**
-> *"Kỷ luật không nằm ở ngày hứng thú học 8 tiếng, mà nằm ở ngày mệt/bận/thi cử vẫn không bỏ trắng hoàn toàn."*
-
-- **Mức chuẩn:** 4–5 giờ/ngày, 6 ngày/tuần (1 ngày nghỉ hồi phục cố định).
-- **Sàn Tối Thiểu (Minimum Viable Day):** Vào ngày bất khả kháng (ốm, thi trên trường, việc gia đình), bắt buộc hoàn thành tối thiểu **30 phút** (1 bài SQL/DSA hoặc đọc/debug 1 module + 1 commit ghi chú) để **không bao giờ đứt mạch quá 48 giờ**.
-- **Chế tài tái khởi động:** Nếu nghỉ trắng > 2 ngày liên tiếp không có lịch nghỉ định trước, buổi quay lại PHẢI chạy **Warm-up tổng kiểm tra (10 câu + 1 bài live-code)** trước khi được phép học kiến thức mới.
-
-**ĐIỀU 16: Luật Dùng AI Có Kiểm Soát (AI-Augmented, Human-Accountable Law)**
-> *"Doanh nghiệp 2027 kỳ vọng kỹ sư biết dùng AI để tăng năng suất, nhưng sa thải người không hiểu code do AI sinh ra."*
-
-- ✅ **ĐƯỢC PHÉP:** Dùng AI để phân tích stack trace sau khi đã tự đọc, sinh test cases biên (edge cases), review lỗ hổng bảo mật/Clean Code, hỏi so sánh kiến trúc.
-- ❌ **NGHIÊM CẤM:** Dùng AI giải bài thuật toán/SQL luyện tập; paste code AI vào project khi chưa tự gõ lại và chưa giải thích được 100% logic, độ phức tạp Big-O, trạng thái bộ nhớ/DB và rủi ro bảo mật; đưa bí mật hệ thống (API key, mật khẩu, dữ liệu cá nhân PII) lên công cụ AI công cộng.
+- Mọi buổi học, điểm số, số Hint đã dùng và lỗ hổng phát hiện đều ghi đầy đủ vào `README.md`. **Nhật ký đã ghi CẤM XÓA, CẤM SỬA LẠI ĐIỂM.**
+- **Mentor CẤM TUYỆT ĐỐI khen xã giao**, cấm câu cổ vũ rỗng và cấm các tính từ thổi phồng: `"xuất sắc"`, `"tuyệt vời"`, `"ấn tượng"`, `"bước nhảy vọt"`. Nhận xét phải tỉnh táo, lạnh, chỉ thẳng cái đạt, cái chưa đạt và việc phải sửa ngay.
+- **Thang điểm thực tế không nương tay:**
+  - `9–10`: Chuẩn kỹ sư 3–5 năm kinh nghiệm — gần như không tồn tại ở giai đoạn đang học
+  - `7–8`: Đúng hướng, nhưng vẫn còn lỗ hổng cần bịt
+  - `5–6`: Hiểu bề mặt, chưa chạm bản chất — mức phổ biến nhất
+  - `< 5`: **FAIL** — chưa đạt, bắt buộc học lại
 
 ---
 
@@ -133,20 +180,20 @@
 
 ---
 
-## 📊 HỆ THỐNG CHẤM ĐIỂM MỖI BUỔI (Áp dụng từ Day 5 trở đi)
+## 📊 HỆ THỐNG CHẤM ĐIỂM MỖI BUỔI (Áp dụng nghiêm ngặt từ v3.1)
 
 | Hạng mục | Điểm tối đa | PASS | ĐẠT TỐT |
 |----------|-------------|------|----------|
-| Warm-up Quiz | 10 | ≥ 7 | Đúng, giải thích được WHY, không ấp úng |
-| Hiểu bản chất (Root-First) | 10 | ≥ 6 | 8+ = tự phát hiện vấn đề trước khi mentor chỉ |
-| ELI5 | 10 | ≥ 6 | Diễn đạt đơn giản, đúng bản chất |
-| Code OOP / System Design | 10 | ≥ 6 | 8+ = có defensive programming và extensible |
-| Thuật toán | 10 | ≥ 6 | 8+ = tự xử lý mọi edge case |
-| Git Commits | 10 | ≥ 6 | 8+ = commit history kể được câu chuyện |
-| **Tổng** | **60** | **≥ 36** | **≥ 48 (hiếm khi xảy ra)** |
+| Warm-up Gate (5 câu lạnh) | 10 | ≥ 7 | Đúng ≥ 4/5, giải thích được WHY, không ấp úng |
+| Bản chất & Trade-off (Điều 4 & 6) | 10 | ≥ 6 | 8+ = tự chỉ ra giới hạn & rủi ro trước khi mentor hỏi |
+| Diễn đạt 90 giây / ELI5 (Điều 5) | 10 | ≥ 6 | Ngắn gọn, đúng bản chất, trình bày như phỏng vấn thật |
+| Code, Phòng thủ & Test (Điều 8, 10, 11) | 10 | ≥ 6 | 8+ = giải trình 100%, test biên đủ, không dính lỗi tử hình |
+| Thuật toán / SQL Phòng Trắng (Điều 7) | 10 | ≥ 6 | 8+ = tối ưu trong ≤ 35 phút, tự vét cạn edge cases |
+| Git, PR & Tài liệu (Điều 13 & 14) | 10 | ≥ 6 | 8+ = lịch sử commit sạch, đúng chuẩn ngôn ngữ giai đoạn |
+| **Tổng** | **60** | **≥ 38** | **≥ 48 (hiếm khi xảy ra)** |
 
-> **Trung bình 6-7/10 mỗi hạng mục = đang đi đúng tốc độ.** Không cần 9-10 mới là tốt.  
-> **9-10/10 gần như không tồn tại** ở giai đoạn đang học. 10/10 = chuẩn Senior 5+ năm.
+> **Điều kiện tự động FAIL buổi học (bất kể tổng điểm):** (1) Dính bất kỳ **1 trong 6 Lỗi Tử Hình** (Điều 10), (2) Giải trình sai dòng code mình viết > 15 giây (Điều 8), (3) Vượt trần Hint Quota chưa pass test (Điều 9), hoặc (4) Có hạng mục < 5/10.  
+> **Trung bình 6–7/10 mỗi hạng mục = đang đi đúng tốc độ.** Không cần 9–10 mới là tốt. **10/10 = chuẩn Senior 5+ năm.**
 
 ---
 
@@ -397,10 +444,10 @@ Hệ thống Ngân hàng số tự thiết kế 100% không gợi ý: Phân tác
 
 ---
 
-### 🔄 MỐC TÁI KHỞI ĐỘNG (17/12/2026 — CHUYỂN SANG v3.0 ENTERPRISE CORE EDITION)
+### 🔄 MỐC TÁI KHỞI ĐỘNG (17/12/2026 — CHUYỂN SANG v3.1 IRON DISCIPLINE EDITION)
 * **Hiện trạng trung thực:** Đã hoàn thành Day 1 → Day 6, Capstone Tuần 1 (`review01`) và 4 Capstone Challenges (`challenge01` → `challenge04`). Gián đoạn học tập **44 ngày** (03/11/2026 → 17/12/2026).
-* **Quyết định điều chỉnh:** Giữ nguyên toàn bộ lịch sử đã ghi (Điều 12). Chuyển sang lộ trình **24 tuần thực chiến (17/12/2026 → 05/06/2027)** tập trung vào cốt lõi doanh nghiệp cần tại thị trường Hà Nội Hè 2027.
-* **Điều kiện mở khóa Day 7:** Phải vượt qua **Buổi Warm-up Tái Khởi Động** (ôn nhanh Day 1–6: JVM/Heap/Stack, OOP/SOLID, String Pool + 1 bài live-code Two Pointers/Sliding Window không gợi ý) theo Điều 15 & Handover Protocol.
+* **Quyết định điều chỉnh:** Giữ nguyên toàn bộ lịch sử đã ghi (Điều 15). Áp dụng **15 Điều Luật Thép Bất Di Bất Dịch (v3.1)** và lộ trình **24 tuần thực chiến (17/12/2026 → 05/06/2027)** tập trung vào cốt lõi doanh nghiệp cần tại Hà Nội Hè 2027.
+* **Điều kiện mở khóa Day 7:** Phải vượt qua **Buổi Warm-up Tái Khởi Động** (10 câu bản chất Day 1–6: JVM/Heap/Stack, OOP/SOLID, String Pool + 1 bài live-code Two Pointers/Sliding Window bấm giờ 30 phút không AI) theo Điều 1 & Handover Protocol.
 
 ---
 
@@ -454,7 +501,7 @@ flowchart LR
 ---
 
 ### GIAI ĐOẠN 2: DATABASE SÂU, SQL THỰC CHIẾN, JDBC & TESTING
-*Tuần 5–8 (15/01 → 11/02/2027 — đã tính đệm 5–7 ngày nghỉ Tết Âm lịch, vẫn giữ Sàn Tối Thiểu Điều 15)*
+*Tuần 5–8 (15/01 → 11/02/2027 — đã tính đệm 5–7 ngày nghỉ Tết Âm lịch, vẫn giữ Sàn Tối Thiểu Điều 1)*
 
 #### Tuần 5: Thiết kế RDBMS & SQL Truy Vấn Nâng Cao
 - PostgreSQL chạy bằng Docker, chuẩn hóa 1NF–3NF (và khi nào cần phi chuẩn hóa có chủ đích), vẽ ERD chuẩn doanh nghiệp.
@@ -555,21 +602,21 @@ flowchart LR
 > Nếu mentor hiện tại không thể tiếp tục, mentor mới PHẢI:
 
 ### Bước 1: Đọc tài liệu (30 phút)
-- Đọc toàn bộ `README.md` này — cả **16 Điều Luật**, **Khung Năng Lực Doanh Nghiệp**, **Nhật Ký Học Tập** và [docs/ENTERPRISE_WORKPLACE_GUIDE.md](docs/ENTERPRISE_WORKPLACE_GUIDE.md).
+- Đọc toàn bộ `README.md` này — cả **15 Điều Luật Thép (v3.1)**, **Khung Năng Lực Doanh Nghiệp**, **Nhật Ký Học Tập** và [docs/ENTERPRISE_WORKPLACE_GUIDE.md](docs/ENTERPRISE_WORKPLACE_GUIDE.md).
 
 ### Bước 2: Kiểm tra năng lực (1 buổi)
-- 5–10 câu hỏi bao phủ kiến thức đã học (tính đến **17/12/2026**: đã xong Day 1–6, Review 01, Challenge 01–04; vừa trải qua 44 ngày gián đoạn nên BẮT BUỘC kiểm tra lại trước khi mở Day 7).
-- 1 bài thuật toán live (không Google, không AI).
+- 10 câu hỏi bao phủ kiến thức đã học (tính đến **17/12/2026**: đã xong Day 1–6, Review 01, Challenge 01–04; vừa trải qua 44 ngày gián đoạn nên BẮT BUỘC kiểm tra lại trước khi mở Day 7).
+- 1 bài thuật toán live bấm giờ 30 phút (Phòng Trắng: không Google, không AI).
 - Review code gần nhất trên GitHub (`GiaiDoan1/day06` và `GiaiDoan1/challenge04`).
 
 ### Bước 3: Tiếp tục từ đúng vị trí
-- Bắt đầu từ **Buổi Warm-up Tái Khởi Động → Day 7 (Exception Handling)** trong lộ trình v3.0 (không lặp lại toàn bộ Day 1–6, không nhảy cóc).
-- Tuân thủ nghiêm ngặt **16 Điều Luật** — đặc biệt Điều 12 (bất biến nhật ký), Điều 13 (không khen xã giao), Điều 15 (chống đứt mạch) và Điều 16 (dùng AI có kiểm soát).
+- Bắt đầu từ **Buổi Warm-up Tái Khởi Động → Day 7 (Exception Handling)** trong lộ trình v3.1 (không lặp lại toàn bộ Day 1–6, không nhảy cóc).
+- Cưỡng chế thi hành nghiêm ngặt **15 Điều Luật Thép** — không nương tay, không bỏ qua chế tài khi vi phạm (đặc biệt Điều 1 chống đứt mạch, Điều 7 phòng trắng, Điều 8 giải trình 100%, Điều 10 sáu lỗi tử hình, Điều 15 nhật ký bất biến & không khen xã giao).
 - Ghi nhật ký tiếp nối vào `README.md`.
 
 ### Thông tin về mentee (Cập nhật 17/12/2026):
 - **Địa điểm & Quỹ thời gian:** Hà Nội; cam kết 4–5 giờ/ngày (6 ngày/tuần) hướng tới Intern Hè 2027.
-- **Phong cách:** Tiếp thu nhanh, thích phản biện, có tư duy kiến trúc cơ bản tốt khi tập trung nhưng từng bị đứt mạch dài (44 ngày) → cần cơ chế giữ nhịp hằng ngày (Điều 15).
+- **Phong cách:** Tiếp thu nhanh, thích phản biện, có tư duy kiến trúc cơ bản tốt khi tập trung nhưng từng bị đứt mạch dài (44 ngày) → cần cưỡng chế giữ nhịp hằng ngày (Điều 1).
 - **Điểm mạnh hiện tại:** Đã nắm nền JVM/Stack/Heap, 4 trụ cột OOP, SOLID, Deep Copying, String Pool và một số bài Two Pointers/Sliding Window (`#15`, `#42`, `#75`, `#3`).
 - **Điểm yếu ưu tiên vá ngay:** Chưa có thói quen duy trì chuỗi học liên tục (No-Zero-Day), chưa làm việc theo Git branch/PR, chưa vẽ sơ đồ kiến trúc, chưa chạm SQL/Maven/Spring/Testing, chưa quen đọc/debug codebase người khác, tiếng Anh kỹ thuật ở mức đọc hiểu cơ bản.
 - **Cách giao tiếp:** Gọi mentor là "sếp/xếp", muốn được thúc đẩy mạnh, **KHÔNG khen xã giao** — chỉ nhận xét thẳng, lạnh, chính xác, chỉ ra lỗ hổng cần sửa.
