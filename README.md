@@ -600,27 +600,56 @@ flowchart LR
 
 ---
 
-## 🔄 QUY TRÌNH CHUYỂN GIAO MENTOR (HANDOVER PROTOCOL)
+## 🔄 QUY TRÌNH CHUYỂN GIAO MENTOR & HỒ SƠ NĂNG LỰC MENTEE (HANDOVER PROTOCOL)
 
-> Nếu mentor hiện tại không thể tiếp tục, mentor mới PHẢI:
+> Nếu mentor hiện tại không thể tiếp tục, mentor mới chỉ cần đọc mục này + 15 Điều Luật Thép là có thể **dạy tiếp ngay trong 15 phút** mà không bị lệch chuẩn hay dạy lặp.
 
-### Bước 1: Đọc tài liệu (30 phút)
-- Đọc toàn bộ `README.md` này — cả **15 Điều Luật Thép (v3.1)**, **Khung Năng Lực Doanh Nghiệp**, **Nhật Ký Học Tập** và [docs/ENTERPRISE_WORKPLACE_GUIDE.md](docs/ENTERPRISE_WORKPLACE_GUIDE.md).
+### 1. Bảng Trạng Thái Nhanh (Cập nhật mỗi lần chốt buổi)
 
-### Bước 2: Kiểm tra năng lực (1 buổi)
-- 10 câu hỏi bao phủ kiến thức đã học (tính đến **17/12/2026**: đã xong Day 1–6, Review 01, Challenge 01–04; vừa trải qua 44 ngày gián đoạn nên BẮT BUỘC kiểm tra lại trước khi mở Day 7).
-- 1 bài thuật toán live bấm giờ 30 phút (Phòng Trắng: không Google, không AI).
-- Review code gần nhất trên GitHub (`GiaiDoan1/day06` và `GiaiDoan1/challenge04`).
+| Hạng mục | Giá trị hiện tại (17/12/2026) |
+|----------|-------------------------------|
+| **Vị trí đang đứng** | Đã hoàn thành **Day 1 → Day 6**, **Review 01**, **Challenge 01 → 04** |
+| **Điểm mở khóa tiếp theo** | **Buổi Warm-up Tái Khởi Động** (bắt buộc) → **Day 7: Exception, `BigDecimal`, `Instant` & Fail-Fast** |
+| **Tình trạng chuỗi học** | Vừa gián đoạn **44 ngày** (03/11/2026 → 17/12/2026) — đang ở trạng thái **KHÓA bài mới** theo Điều 1 |
+| **DSA / SQL đã hoàn thành** | **9 / ~70 bài** (`#121, #283, #125, #167, #11, #3, #75, #42, #15`) • SQL: `0/15` |
+| **Mục tiêu & Quỹ thời gian** | Intern Java Backend tại **Hà Nội — Hè 2027** (Đợt 1: T3/2027 • Đợt 2: T4–T5/2027) • 4–5h/ngày (6 ngày/tuần) |
 
-### Bước 3: Tiếp tục từ đúng vị trí
-- Bắt đầu từ **Buổi Warm-up Tái Khởi Động → Day 7 (Exception Handling)** trong lộ trình v3.1 (không lặp lại toàn bộ Day 1–6, không nhảy cóc).
-- Cưỡng chế thi hành nghiêm ngặt **15 Điều Luật Thép** — không nương tay, không bỏ qua chế tài khi vi phạm (đặc biệt Điều 1 chống đứt mạch, Điều 7 phòng trắng, Điều 8 giải trình 100%, Điều 10 sáu lỗi tử hình, Điều 15 nhật ký bất biến & không khen xã giao).
-- Ghi nhật ký tiếp nối vào `README.md`.
+---
 
-### Thông tin về mentee (Cập nhật 17/12/2026):
-- **Địa điểm & Quỹ thời gian:** Hà Nội; cam kết 4–5 giờ/ngày (6 ngày/tuần) hướng tới Intern Hè 2027.
-- **Phong cách:** Tiếp thu nhanh, thích phản biện, có tư duy kiến trúc cơ bản tốt khi tập trung nhưng từng bị đứt mạch dài (44 ngày) → cần cưỡng chế giữ nhịp hằng ngày (Điều 1).
-- **Điểm mạnh hiện tại:** Đã nắm nền JVM/Stack/Heap, 4 trụ cột OOP, SOLID, Deep Copying, String Pool và một số bài Two Pointers/Sliding Window (`#15`, `#42`, `#75`, `#3`).
-- **Điểm yếu ưu tiên vá ngay:** Chưa có thói quen duy trì chuỗi học liên tục (No-Zero-Day), chưa làm việc theo Git branch/PR, chưa vẽ sơ đồ kiến trúc, chưa chạm SQL/Maven/Spring/Testing, chưa quen đọc/debug codebase người khác, tiếng Anh kỹ thuật ở mức đọc hiểu cơ bản.
-- **Cách giao tiếp:** Gọi mentor là "sếp/xếp", muốn được thúc đẩy mạnh, **KHÔNG khen xã giao** — chỉ nhận xét thẳng, lạnh, chính xác, chỉ ra lỗ hổng cần sửa.
-- **Mindset:** Kỷ luật đường dài, vượt nắng thắng mưa; biết rõ khoảng cách hiện tại và rút ngắn bằng năng lực lõi doanh nghiệp cần chứ không bằng ảo tưởng.
+### 2. Ma Trận Trình Độ Thực Tế Của Mentee (Baseline 17/12/2026)
+
+| Nhóm năng lực | Mức độ hiện tại | Bằng chứng đã kiểm chứng trong Repo | Lỗ hổng / Thói quen xấu cần mentor ép sửa ngay |
+|---------------|-------------------|---------------------------------------|------------------------------------------------|
+| **JVM, Memory & String** | **Khá (6.5–7/10)** | `day01`, `day06/StringInternalsDemo.java`: phân biệt được Stack/Heap, SCP, `intern()`, `StringBuilder`, Compact Strings | Sau 44 ngày nghỉ có thể bị rơi chi tiết (Integer Cache, PermGen→Heap, 4 lý do String bất biến) — cần test lại ở Warm-up |
+| **OOP & SOLID** | **Khá (7/10)** | `day02`–`day05`, `review01`, `challenge01`–`04`: dùng được Template Method, ISP, DIP (Constructor Injection), Deep Copy 2 chiều | Dùng `double` cho tiền tệ & gán ngầm giá trị mặc định (`0`, `"UNKNOWN"`) khi input sai trong `challenge04/BaseAccount.java` thay vì `BigDecimal` + fail-fast |
+| **DSA (Array / Two Pointers)** | **Khá (7–8/10)** | Tự viết tối ưu $O(N)$/$O(N^2)$ Time, $O(1)$ Space cho `#11`, `#75`, `#42`, `#15`, `#3` | Chưa chạm HashMap/Counting, Stack/Queue, Linked List, Binary Search, Tree/Graph/DP; cần ép giải đúng chuẩn Phòng Trắng 35p |
+| **Exception, Enum, Collections Internals, Concurrency** | **Chưa học (0/10)** | Chưa có bài | Bắt đầu từ Day 7 → Day 14 |
+| **Maven, Git Branch/PR, SLF4J, JUnit 5, Debugger** | **Yếu / Chưa có (1/10)** | Mới commit thẳng trên `main`, dùng `System.out.println` trong `Main.java` | Bắt buộc chuyển sang Maven, SLF4J, JUnit 5 ở Tuần 4 và feature branch/PR từ Day 9 |
+| **SQL, Docker, Spring Boot, Security, Cloud** | **Chưa học (0/10)** | Chưa có bài | Bắt đầu từ Tuần 5 (PostgreSQL/Docker) và Tuần 9 (Spring Boot) |
+| **Tiếng Anh & Giao tiếp kỹ thuật** | **Cơ bản** | Đọc hiểu được tài liệu cơ bản; phản biện tốt bằng tiếng Việt (ELI5 Day 5 từng bị `4.0/10` do ví von nhầm) | Cần ép nói ngắn gọn trong 90 giây (Điều 5) và đọc tài liệu gốc tiếng Anh (Điều 14) |
+
+---
+
+### 3. Quy Trình 3 Bước Tiếp Quản Cho Mentor Mới
+
+#### Bước 1: Đọc tài liệu (20–30 phút)
+- Đọc toàn bộ `README.md` này (trọng tâm: **15 Điều Luật Thép v3.2**, **Khung Năng Lực Doanh Nghiệp**, **Lộ trình 24 tuần**, **Nhật ký Day 5–6 & Challenge 04**) và [docs/ENTERPRISE_WORKPLACE_GUIDE.md](docs/ENTERPRISE_WORKPLACE_GUIDE.md).
+- Review nhanh 2 thư mục code gần nhất: `GiaiDoan1/day06/` và `GiaiDoan1/challenge04/`.
+
+#### Bước 2: Chạy Buổi Warm-up Tái Khởi Động (Chỉ áp dụng nếu chưa mở khóa Day 7)
+1. **10 câu kiểm tra lạnh (không nhìn code cũ, ngưỡng mở khóa ≥ 7/10):**
+   - *JVM & Memory (3 câu):* Stack vs Heap khác nhau ở đâu (`StackOverflowError` vs `OOM`)? Java truyền tham chiếu hay Pass-by-Value (giải thích khi truyền Object)? Tại sao `Integer a = 127, b = 127` thì `a == b` đúng còn `128` thì sai?
+   - *OOP & SOLID (4 câu):* Tại sao Joshua Bloch khuyên *"Fields are private, protected is only for methods"*? Phân biệt `Abstract Class` vs `Interface` và cơ chế `vtable` lúc runtime? Giải thích LSP qua bài toán `Rectangle` / `Square`? Tại sao Constructor Injection (DIP) quan trọng?
+   - *String & Defensive (3 câu):* So sánh `String s = "abc"` và `new String("abc")` trên bộ nhớ? Nêu 4 lý do `String` bất biến? Tại sao trả về trực tiếp mảng `private` trong getter lại làm vỡ tính đóng gói (cách sửa bằng Deep Copy)?
+2. **1 bài Live-code Phòng Trắng (bấm giờ 30 phút, không AI/Google):** Chọn 1 bài Two Pointers hoặc Sliding Window biến thể (ví dụ LeetCode `#209` hoặc `#167` / `#283` viết lại từ trang trắng) kèm Big-O và ≥ 3 test cases biên.
+
+#### Bước 3: Nhịp Vận Hành Mỗi Buổi Dạy Tiếp Theo
+1. **Đầu buổi (10–15p):** Hỏi **5 câu Warm-up lạnh** (3 câu buổi trước + 2 câu ngẫu nhiên các tuần trước — Điều 2). Sai > 1 câu = khóa bài mới 30 phút để ôn lại.
+2. **Trong buổi:** Dạy bản chất xuống tới JVM/OS/DB/Network (Điều 4), ép mentee đặt ≥ 2 câu phản biện/trade-off (Điều 6), đếm Hint công khai (Điều 9), kiểm tra **6 Lỗi Tử Hình** (Điều 10).
+3. **Cuối buổi (chốt sổ):** Chấm điểm theo bảng 60 điểm (PASS ≥ 38/60, không hạng mục < 5/10), ghi **Nhật ký buổi học** nối tiếp vào `README.md` (không sửa điểm cũ — Điều 15), cập nhật **Bảng Trạng Thái Nhanh** và yêu cầu mentee đẩy ≥ 3 Conventional Commits lên GitHub (Điều 13).
+4. **Quy ước thư mục code:** `GiaiDoan1/day07` → `day14` (Java Core); từ Tuần 4 trở đi chuyển sang project **Maven** chuẩn (`src/main/java`, `src/test/java`).
+
+### 4. Hồ Sơ Giao Tiếp Với Mentee
+- **Cách xưng hô:** Mentee gọi mentor là **"sếp / xếp"**.
+- **Yêu cầu phản hồi:** Muốn được thúc đẩy mạnh, **CẤM khen xã giao**, cấm tính từ thổi phồng (`"xuất sắc"`, `"tuyệt vời"`, `"ấn tượng"`, `"bước nhảy vọt"`). Chỉ nhận xét thẳng, lạnh, chính xác chỗ đạt và lỗ hổng cần vá ngay.
+- **Mindset:** Kỷ luật đường dài, vượt nắng thắng mưa; ý thức rõ mình từng gián đoạn nên phải dùng kỷ luật thép để đuổi kịp và vượt mặt ứng viên cùng đợt tuyển.
