@@ -1,16 +1,20 @@
 # ⚔️ HIẾN PHÁP HỌC TẬP — JAVA BACKEND INTERN / FRESHER 2027
 
-> **Phiên bản:** 2.0 IRON EDITION  
-> **Hiệu lực:** 29/10/2026 → 06/2027  
+> **Phiên bản:** 3.0 ENTERPRISE CORE EDITION *(Kỷ luật đường dài • Vượt nắng thắng mưa)*  
+> **Hiệu lực tái hiệu chỉnh:** 17/12/2026 → 06/2027 *(nối tiếp v2.0 từ sau Day 6 & Challenge 04)*  
 > **Tính chất:** Đây là tài liệu gốc duy nhất (Single Source of Truth). Bất kỳ mentor/AI/thầy nào tiếp quản đều PHẢI đọc và tuân thủ tài liệu này. Không có ngoại lệ.  
 > **Kỹ sư (Mentee):** `junn-noob`  
-> **Mục tiêu cuối cùng:** Nhận offer Java Backend Intern/Fresher tại Viettel Digital Talent / VNPay / FPT IS / Rikkeisoft / KMS — Hè 2027  
-> **Kế hoạch:** 32 tuần (~7.5 tháng), từ **23/10/2026** đến **06/2027**  
-> **Kim chỉ nam:** *"Học sâu bản chất, không học vẹt bề nổi. Kiến thức nào chắc ngay kiến thức đó. Đi từ gốc rễ JVM, OS, Database đến Framework."*
+> **Mục tiêu cuối cùng:** Nhận offer **Java Backend Intern/Fresher tại Hà Nội — Hè 2027**  
+> - *Đợt 1 (T2–T3/2027):* Viettel Digital Talent, Techcombank, MB Bank, VPBank  
+> - *Đợt 2 (T4–T5/2027):* VNPAY, FPT Software, MISA, VNPT IT, One Mount, CMC Global, Rikkeisoft, Sun\*, Sapo, NTQ  
+> **Kế hoạch thực chiến còn lại:** **24 tuần (~680–750 giờ)**, cam kết **4–5 giờ/ngày (6 ngày/tuần)** từ **17/12/2026** đến **05/06/2027**  
+> **Kim chỉ nam:** *"Kỷ luật đường dài, vượt nắng thắng mưa. Học sâu bản chất bất biến doanh nghiệp cần, làm chủ quy trình sản xuất phần mềm để linh hoạt thích nghi trong mọi môi trường kỹ thuật."*
+
+> **Ghi nhận thực tế (17/12/2026):** Đã gián đoạn **44 ngày** kể từ commit gần nhất (`03/11/2026` — Day 6). Quỹ đệm thời gian không còn. Phiên bản 3.0 cắt bỏ phần học thuật dàn trải, dồn toàn lực vào **cốt lõi doanh nghiệp trả tiền** và khả năng làm việc thực tế trong team kỹ thuật.
 
 ---
 
-## 🔒 14 ĐIỀU LUẬT SẮT (KHÔNG ĐƯỢC VI PHẠM)
+## 🔒 16 ĐIỀU LUẬT SẮT (KHÔNG ĐƯỢC VI PHẠM)
 
 > Vi phạm bất kỳ điều nào = buổi học đó **KHÔNG ĐƯỢC TÍNH**, phải học lại.
 
@@ -61,11 +65,11 @@
 
 **ĐIỀU 11: Luật Tiến Hóa Ngôn Ngữ (Language Evolution Law)**
 
-| Giai đoạn | Tên biến/hàm/class | Comment trong code | Commit message | README |
+| Giai đoạn (lộ trình v3.0) | Tên biến/hàm/class | Comment trong code | Commit message | README |
 |-----------|--------------------|--------------------|----------------|--------|
-| GĐ1 (Tuần 1-6) | 🇬🇧 Tiếng Anh | 🇻🇳 Tiếng Việt OK | 🇬🇧 Tiếng Anh | 🇻🇳 Tiếng Việt |
-| GĐ2 (Tuần 7-12) | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh | 🇻🇳🇬🇧 Song ngữ |
-| GĐ3+ (Tuần 13+) | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh (mô tả project) |
+| GĐ1 (Tuần 1-4) | 🇬🇧 Tiếng Anh | 🇻🇳 Tiếng Việt OK | 🇬🇧 Tiếng Anh | 🇻🇳 Tiếng Việt |
+| GĐ2 (Tuần 5-8) | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh | 🇻🇳🇬🇧 Song ngữ |
+| GĐ3+ (Tuần 9+) | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh | 🇬🇧 Tiếng Anh (mô tả project & API docs) |
 
 **ĐIỀU 12: Luật Nhật Ký Bất Di Bất Dịch (Immutable Log Law)**
 > *"Mọi buổi học PHẢI được ghi lại trong README.md đầy đủ. Nhật ký đã ghi KHÔNG ĐƯỢC XÓA hay SỬA lại điểm."*
@@ -88,6 +92,44 @@
 - **Bài khó / Capstone:** Tối đa **5 lần gợi ý** từ mentor.
 - Mỗi lần mentee hỏi hướng đi, nhờ sửa bug logic, hoặc mentor phải chỉ ra lỗi sai để làm lại được tính là **1 lần gợi ý (1 Hint)**.
 - Khi chạm mức trần mà code vẫn không pass bộ test $\implies$ **Bài nộp bị hủy (0 điểm)**. Mentee phải tự xóa đi viết lại từ trang giấy trắng.
+
+### NHÓM E — KỶ LUẬT ĐƯỜNG DÀI & CHUẨN DOANH NGHIỆP 2027
+
+**ĐIỀU 15: Luật Chống Đứt Mạch — Vượt Nắng Thắng Mưa (No-Zero-Day Continuity Law)**
+> *"Kỷ luật không nằm ở ngày hứng thú học 8 tiếng, mà nằm ở ngày mệt/bận/thi cử vẫn không bỏ trắng hoàn toàn."*
+
+- **Mức chuẩn:** 4–5 giờ/ngày, 6 ngày/tuần (1 ngày nghỉ hồi phục cố định).
+- **Sàn Tối Thiểu (Minimum Viable Day):** Vào ngày bất khả kháng (ốm, thi trên trường, việc gia đình), bắt buộc hoàn thành tối thiểu **30 phút** (1 bài SQL/DSA hoặc đọc/debug 1 module + 1 commit ghi chú) để **không bao giờ đứt mạch quá 48 giờ**.
+- **Chế tài tái khởi động:** Nếu nghỉ trắng > 2 ngày liên tiếp không có lịch nghỉ định trước, buổi quay lại PHẢI chạy **Warm-up tổng kiểm tra (10 câu + 1 bài live-code)** trước khi được phép học kiến thức mới.
+
+**ĐIỀU 16: Luật Dùng AI Có Kiểm Soát (AI-Augmented, Human-Accountable Law)**
+> *"Doanh nghiệp 2027 kỳ vọng kỹ sư biết dùng AI để tăng năng suất, nhưng sa thải người không hiểu code do AI sinh ra."*
+
+- ✅ **ĐƯỢC PHÉP:** Dùng AI để phân tích stack trace sau khi đã tự đọc, sinh test cases biên (edge cases), review lỗ hổng bảo mật/Clean Code, hỏi so sánh kiến trúc.
+- ❌ **NGHIÊM CẤM:** Dùng AI giải bài thuật toán/SQL luyện tập; paste code AI vào project khi chưa tự gõ lại và chưa giải thích được 100% logic, độ phức tạp Big-O, trạng thái bộ nhớ/DB và rủi ro bảo mật; đưa bí mật hệ thống (API key, mật khẩu, dữ liệu cá nhân PII) lên công cụ AI công cộng.
+
+---
+
+## 🧭 KHUNG NĂNG LỰC CỐT LÕI DOANH NGHIỆP CẦN (ENTERPRISE CORE 2027)
+
+> Mục tiêu không phải học thuộc một framework cụ thể, mà nắm chắc **4 trụ cột cốt lõi** để vào bất kỳ doanh nghiệp nào (Ngân hàng, Fintech, Product, Outsourcing) đều có thể đọc code, phối hợp nhóm và chuyển đổi stack linh hoạt. Chi tiết quy trình làm việc hằng ngày xem tại [docs/ENTERPRISE_WORKPLACE_GUIDE.md](docs/ENTERPRISE_WORKPLACE_GUIDE.md).
+
+| Trụ cột | Doanh nghiệp thực sự cần gì? | Kỹ năng bắt buộc nắm chắc | Giá trị linh hoạt đường dài |
+|---------|------------------------------|---------------------------|-----------------------------|
+| **1. Gốc rễ kỹ thuật bất biến** | Người xử lý được bài toán lõi, không gãy khi đổi ngôn ngữ/framework | Java Core 17/21 (OOP/SOLID, Collections, Concurrency, JVM), SQL sâu (Index, `EXPLAIN`, ACID, Isolation, Locking), HTTP/REST, Linux cơ bản | Chuyển từ Java sang Go / .NET / Node.js chỉ mất 2–4 tuần vì bản chất OS, DB, Network, Concurrency giống hệt nhau |
+| **2. Vận hành chuẩn đội nhóm** | Người vào team là ghép nhịp được ngay, không phá code chung | Git Teamwork (feature branch, rebase/merge, xử lý conflict, PR rõ ràng), Maven, Docker Compose, Flyway migration, Đọc/Debug code người khác bằng Debugger, JUnit 5 + Mockito, SLF4J Logging | Không còn câu *"máy em chạy bình thường"*; giảm 50% thời gian mentor/Senior phải kèm cặp |
+| **3. Tư duy Hệ thống & Bảo mật 2027** | Người viết code chịu tải, không gây rò rỉ dữ liệu & tuân thủ pháp luật VN | Concurrency Control (Locking, Idempotency Key), Redis Caching & Rate Limiting, Async Queue (RabbitMQ/Kafka cơ bản), OWASP cơ bản (SQLi, XSS, Broken Access Control), JWT/RBAC, PII Masking & Audit Log *(Luật BVDLCN 01/2026 & Luật An ninh dữ liệu 01/07/2027)* | Tách biệt hoàn toàn khỏi 70% ứng viên chỉ biết CRUD đơn giản dễ bị AI thay thế |
+| **4. Thích nghi & Phối hợp doanh nghiệp** | Người hiểu nghiệp vụ, chủ động xử lý bế tắc và giao tiếp kỹ thuật rõ ràng | Phân tích yêu cầu & hỏi rõ edge cases trước khi code (Product Mindset), Quy tắc 30 phút tự tra cứu trước khi hỏi, Báo cáo lỗi có ngữ cảnh, Agile/Scrum (Daily Standup), Tiếng Anh đọc tài liệu gốc & log | Làm việc độc lập nhanh, tạo độ tin cậy cao để chuyển từ Intern lên Fresher/Junior sau 3–6 tháng |
+
+### Chênh lệch cốt lõi: "Code đi học" vs. "Code doanh nghiệp"
+
+| Tiêu chí | Code bài tập / Tự học bề nổi | Chuẩn doanh nghiệp áp dụng trong Repo này |
+|----------|------------------------------|-------------------------------------------|
+| **Debug lỗi** | Chèn `System.out.println` đoán mò hoặc copy lỗi ném thẳng cho AI | Đọc Stack Trace từ gốc (root cause), đặt Breakpoint bằng Debugger, tái hiện bằng Unit Test |
+| **Cơ sở dữ liệu** | Chỉ viết CRUD chạy được với 10 dòng dữ liệu mẫu | Kiểm tra `EXPLAIN ANALYZE`, đặt Index đúng, xử lý N+1 Query, chặn race condition bằng Transaction & Lock |
+| **Bảo mật & Dữ liệu** | Lưu mật khẩu thô, log thẳng toàn bộ request/thông tin người dùng | Hash BCrypt, phân quyền RBAC, validate đầu vào, che giấu PII (SĐT, CCCD, STK) trong log, lưu Audit Log |
+| **Môi trường chạy** | Chạy tay trên máy cá nhân, cài DB rời rạc | 1 lệnh `docker compose up`, Flyway tự tạo schema, cấu hình tách biệt qua biến môi trường & Profiles |
+| **Làm việc nhóm** | 1 nhánh `main`, commit chung chung, không viết test | Feature branch, Conventional Commits, Pull Request tự review kèm test pass trên GitHub Actions CI |
 
 ---
 
@@ -355,154 +397,156 @@ Hệ thống Ngân hàng số tự thiết kế 100% không gợi ý: Phân tác
 
 ---
 
-## 📅 LỘ TRÌNH CHI TIẾT 32 TUẦN
-
-```mermaid
-flowchart LR
-    A["🟢 Tuần 6\nGĐ1 Done\nJava Core\n18 bài LeetCode\nMyHashMap tự viết"] 
-    --> B["🔵 Tuần 12\nGĐ2 Done\nSQL+JDBC+JUnit\n30 bài tổng\nCoverage>80%"]
-    --> C["🟣 Tuần 20\nGĐ3 Done\nSpring Boot\n40 bài tổng\nREST API chuẩn"]
-    --> D["🟠 Tuần 26\nGĐ4 Done\nKey Project Live\n50 bài tổng\nDocker+CI/CD"]
-    --> E["🔴 Tuần 32\nGĐ5 Done\n60 bài tổng\nCV+LinkedIn\nNHẬN OFFER"]
-```
-
-> Mỗi checkpoint là 1 cánh cửa. **Không đạt = không được sang giai đoạn tiếp.**
-
-### GIAI ĐOẠN 1: JAVA CORE DEEP DIVE & BẢN CHẤT HỆ THỐNG
-*Tuần 1-6 (23/10/2026 → 04/12/2026)*
-
-#### Tuần 1 ✅ (Đã hoàn thành)
-- [x] JVM Internals, Stack vs Heap, Pass-by-Value, Definite Assignment
-- [x] 4 tính chất OOP: Encapsulation, Inheritance, Polymorphism, Abstraction
-- [x] Template Method Pattern, Defensive Copying, vtable
-- [x] Thuật toán: #121, #283, #125
-- [x] Capstone: Hệ thống giao vận E-commerce
-
-#### Tuần 2 (28/10 → 01/11/2026) — SOLID hoàn chỉnh & String Internals
-| Buổi | OOP/Design | Thuật toán | Output |
-|------|-----------|------------|--------|
-| Day 4 ✅ | S, O, L + LSP Rectangle/Square | #167 Two Sum II | Đã hoàn thành |
-| Day 5 ✅ | **I (Interface Segregation) + D (Dependency Inversion)** | #11 Container With Most Water | Code ISP/DIP + thuật toán |
-| Day 6 ✅ | **String Deep Dive:** String Pool, `intern()`, StringBuilder vs StringBuffer | #3 Longest Substring Without Repeating (**Sliding Window**) | Code demo String Pool + LeetCode #3 |
-| Review 02 | Capstone Tuần 2: Hệ thống áp dụng đủ 5 SOLID | — | Project + Class Diagram |
-
-#### Tuần 3 (03/11 → 08/11/2026) — Exception Handling & Enum
-| Buổi | Core | Thuật toán | Output |
-|------|------|------------|--------|
-| Day 7 | **Exception:** Checked vs Unchecked, Call Stack Unwinding, `try-with-resources` | #206 Reverse Linked List | Custom Exception hierarchy |
-| Day 8 | **Enum & Static:** Enum internals (singleton trên Heap), Static loading order | #21 Merge Two Sorted Lists | State Machine bằng Enum |
-| Day 9 | **Nested Classes & Lambda Preview:** Inner → Anonymous → Lambda | #876 Middle of Linked List | Observer Pattern |
-| Review 03 | Bug Hunter Session #1: Đọc 3 đoạn code có bug | Tổng hợp | Sửa bug + giải thích gốc rễ |
-
-#### Tuần 4 (10/11 → 15/11/2026) — Collections Internals (Phần 1)
-| Buổi | Core | Thuật toán | Output |
-|------|------|------------|--------|
-| Day 10 | **ArrayList Deep Dive:** resize 1.5x, amortized O(1). **Tự cài `MyArrayList<E>`** | #20 Valid Parentheses (Stack) | `MyArrayList.java` |
-| Day 11 | **LinkedList Deep Dive:** Node trên Heap, Cache locality. **Tự cài `MySinglyLinkedList<E>`** | #155 Min Stack | `MySinglyLinkedList.java` |
-| Day 12 | **Iterator Pattern, `Comparable`/`Comparator`:** Implement `Iterable<E>` cho MyArrayList | #242 Valid Anagram (HashMap counting) | Iterator + Comparator |
-| Review 04 | Capstone: Ứng dụng dùng MyArrayList tự viết (không java.util) | — | Project + sơ đồ |
-
-#### Tuần 5 (17/11 → 22/11/2026) — Collections Internals (Phần 2)
-| Buổi | Core | Thuật toán | Output |
-|------|------|------------|--------|
-| Day 13 | **HashMap Deep Dive:** Bucket, hash, collision, load factor 0.75, Red-Black Tree (8). **Tự cài `MyHashMap<K,V>`** | #1 Two Sum (HashMap) | `MyHashMap.java` |
-| Day 14 | **Hợp đồng `equals()` & `hashCode()`:** 5 quy tắc, bẫy khi quên override | #49 Group Anagrams | Demo equals/hashCode |
-| Day 15 | **TreeMap/TreeSet, HashSet:** Red-Black Tree concept, NavigableMap | #347 Top K Frequent Elements | Benchmark HashMap vs TreeMap |
-| Review 05 | Bug Hunter #2 + Capstone: Ứng dụng dùng MyHashMap tự viết | — | Project + benchmark |
-
-#### Tuần 6 (24/11 → 04/12/2026) — Modern Java & GĐ1 FINAL
-| Buổi | Core | Thuật toán | Output |
-|------|------|------------|--------|
-| Day 16 | **Generics:** Type Erasure, Wildcards, PECS Rule | #704 Binary Search | Refactor MyArrayList/MyHashMap Generics |
-| Day 17 | **Lambda & Functional Interface:** `@FunctionalInterface`, method reference, `Predicate/Function/Consumer/Supplier` | #33 Search in Rotated Sorted Array | Function composition pipeline |
-| Day 18 | **Stream API:** Lazy evaluation, `collect()`, `reduce()`, parallel stream pitfalls, `Optional` | #75 Sort Colors (Dutch National Flag) | Refactor for-loop → Stream |
-| Day 19 | **Java 17-21:** `record`, `sealed class`, pattern matching, switch expression | — | Refactor code cũ modern syntax |
-| 🏆 FINAL | **CAPSTONE GĐ1:** Console app chuẩn SOLID, Collections tự cài, Stream, Generics, modern Java | — | Full project + Class Diagram |
-
-### GIAI ĐOẠN 2: DATABASE, JDBC & TESTING
-*Tuần 7-12 (05/12/2026 → 15/01/2027)*
-
-#### Tuần 7-8: RDBMS & SQL
-- PostgreSQL, DDL/DML, Chuẩn hóa 1NF-3NF, ERD
-- JOINs, GROUP BY, HAVING, Subquery, CTE, Window Functions
-- ACID, Isolation Levels, demo Dirty Read / Phantom Read
-- ≥ 10 bài LeetCode SQL (#175, #176, #177, #178, #181...)
-
-#### Tuần 9: Indexing & Query Optimization
-- B+Tree, Clustered vs Non-Clustered, Composite Index
-- `EXPLAIN ANALYZE`, JDBC `PreparedStatement`, SQL Injection demo
-
-#### Tuần 10: Build Tools & JDBC Production
-- Maven `pom.xml`, Gradle cơ bản, HikariCP Connection Pool
-- DAO Pattern, Flyway database migration
-
-#### Tuần 11-12: Testing & GĐ2 Final
-- JUnit 5, Mockito, Integration Test vs Unit Test
-- Thuật toán: Stack, Queue, Binary Search (≥ 6 bài)
-- 🏆 CAPSTONE GĐ2: Java + JDBC + PostgreSQL + DAO + HikariCP + Flyway + JUnit, coverage > 80%
-
-### GIAI ĐOẠN 3: SPRING BOOT & KIẾN TRÚC BACKEND
-*Tuần 13-20 (16/01/2027 → 12/03/2027)*
-
-#### Tuần 13-14: Spring Core & IoC
-- IoC Container, Bean Lifecycle, DI (Constructor Injection), Bean Scopes
-- Spring AOP, `@Transactional` internals, Profiles & Config
-
-#### Tuần 15-16: RESTful API
-- Layered Architecture (Controller → Service → Repository → DTO)
-- Bean Validation, Global Exception Handling, Logging (SLF4J + Logback)
-- SpringDoc OpenAPI, Thuật toán: Tree, Graph (≥ 4 bài)
-
-#### Tuần 17-18: Spring Data JPA & Hibernate
-- Entity States, Relationships, **Vấn đề N+1** (JOIN FETCH / @EntityGraph)
-- Pagination, Specification, Flyway + JPA, Auditing
-
-#### Tuần 19-20: Security, Caching & GĐ3 Final
-- Spring Security 6, JWT (Access + Refresh Token), OAuth2 cơ bản
-- Redis Caching, Rate Limiting
-- 🏆 CAPSTONE GĐ3: REST API + Security + JWT + JPA (không N+1) + Redis + Swagger
-
-### GIAI ĐOẠN 4: DỰ ÁN THỰC CHIẾN & DEVOPS
-*Tuần 21-26 (13/03/2027 → 23/04/2027)*
-
-#### Tuần 21-22: Key Project Design & Sprint 1
-- Requirements, System Design, DB Schema, Concurrency Control (Locking)
-
-#### Tuần 23-24: Advanced Features & Sprint 2-3
-- RabbitMQ/Kafka, WebSocket, Technical Blog (2-3 bài Viblo/Dev.to)
-
-#### Tuần 25-26: DevOps & Deploy
-- Docker, CI/CD (GitHub Actions), Prometheus + Grafana
-- Deploy live lên Cloud
-- 🏆 CAPSTONE GĐ4: Full project, Dockerized, CI/CD, live demo, benchmark
-
-### GIAI ĐOẠN 5: PHỎNG VẤN & SĂN JOB
-*Tuần 27-32 (24/04/2027 → 05/06/2027)*
-
-- CV chuẩn ATS, LinkedIn, GitHub profile
-- Mock Interview: Java Core 50 câu, Spring Boot + DB 50 câu
-- System Design cơ bản, Behavioral Interview (STAR)
-- Nộp hồ sơ + Phỏng vấn → 🎯 **NHẬN OFFER**
+### 🔄 MỐC TÁI KHỞI ĐỘNG (17/12/2026 — CHUYỂN SANG v3.0 ENTERPRISE CORE EDITION)
+* **Hiện trạng trung thực:** Đã hoàn thành Day 1 → Day 6, Capstone Tuần 1 (`review01`) và 4 Capstone Challenges (`challenge01` → `challenge04`). Gián đoạn học tập **44 ngày** (03/11/2026 → 17/12/2026).
+* **Quyết định điều chỉnh:** Giữ nguyên toàn bộ lịch sử đã ghi (Điều 12). Chuyển sang lộ trình **24 tuần thực chiến (17/12/2026 → 05/06/2027)** tập trung vào cốt lõi doanh nghiệp cần tại thị trường Hà Nội Hè 2027.
+* **Điều kiện mở khóa Day 7:** Phải vượt qua **Buổi Warm-up Tái Khởi Động** (ôn nhanh Day 1–6: JVM/Heap/Stack, OOP/SOLID, String Pool + 1 bài live-code Two Pointers/Sliding Window không gợi ý) theo Điều 15 & Handover Protocol.
 
 ---
 
-## 📈 BẢNG THUẬT TOÁN BẮT BUỘC (~60 BÀI)
+## 📅 LỘ TRÌNH THỰC CHIẾN 24 TUẦN (17/12/2026 → 05/06/2027)
 
-| Pattern | Số bài | GĐ | Bài tiêu biểu |
-|---------|--------|----|----------------|
-| Array / One-Pass | 5 | 1 | #121, #283, #75 |
-| Two Pointers | 6 | 1 | #125, #167, #11, #15 |
-| Sliding Window | 4 | 1 | #3, #209, #438 |
-| HashMap / Counting | 5 | 1-2 | #1, #242, #49, #347 |
-| Stack / Queue | 4 | 1-2 | #20, #155, #232 |
-| Linked List | 4 | 1 | #206, #21, #876, #141 |
-| Binary Search | 4 | 1-2 | #704, #33, #34 |
-| Tree (BFS/DFS) | 5 | 3 | #104, #226, #102, #98 |
-| Graph | 3 | 3 | #200, #133 |
-| Dynamic Programming | 5 | 3-4 | #70, #198, #322, #300 |
-| Greedy | 3 | 4 | #55, #134 |
-| SQL (LeetCode DB) | 10 | 2 | #175, #176, #177, #178, #181 |
-| **TỔNG** | **~60+** | | |
+```mermaid
+flowchart LR
+    A["🟢 Tuần 1–4 (14/01/27)\nGĐ1: Java Core & Concurrency\nDay 7→14 + Bug Hunter\n~25 bài DSA + Maven"]
+    --> B["🔵 Tuần 5–8 (11/02/27)\nGĐ2: SQL Sâu, JDBC & Test\nIndex/Lock + Flyway + JUnit5\n+15 bài SQL (có đệm Tết)"]
+    --> C["🟣 Tuần 9–13 (18/03/27)\nGĐ3: Spring Boot + MVP Live\nJWT/JPA/Docker/CI + CV ATS\n🎯 NỘP SỚM ĐỢT 1 (T3)"]
+    --> D["🟠 Tuần 14–19 (29/04/27)\nGĐ4: Flagship Chuẩn DN\nRedis/Lock/Queue/PII/LoadTest\n~75 bài DSA+SQL"]
+    --> E["🔴 Tuần 20–24 (05/06/27)\nGĐ5: Săn Offer Đợt 2 HN\n25–40 CV + 80 câu phỏng vấn\n🎯 CHỐT OFFER HÈ 2027"]
+```
+
+> Mỗi checkpoint là 1 cánh cửa. **Không đạt đầu ra bắt buộc = không được sang giai đoạn tiếp.**  
+> **Cấu trúc chuẩn 4.5 giờ/ngày (6 ngày/tuần):** `45p` DSA/SQL (tự code không AI) + `2h15p` Học sâu & code dự án + `1h` Debug, viết Unit Test, Git commit + `30p` Ôn câu hỏi "Tại sao?" & đọc tài liệu tiếng Anh chính chủ.
+
+### GIAI ĐOẠN 1: HOÀN TẤT JAVA CORE CỐT LÕI & CONCURRENCY THỰC CHIẾN
+*Tuần 1–4 (17/12/2026 → 14/01/2027) — Nối tiếp từ sau Day 6*
+
+#### Đã hoàn thành trước tái khởi động ✅
+- [x] **Day 1–6, Review 01, Challenge 01–04:** JVM Internals, Stack/Heap, 4 trụ cột OOP, trọn bộ 5 nguyên lý SOLID, Template Method, Deep Defensive Copying, String Pool/Compact Strings, Two Pointers & Sliding Window (`#121, #283, #125, #167, #11, #3, #75, #42, #15`).
+
+#### Tuần 1 (17/12 → 23/12/2026) — Tái khởi động, Exception, Enum & Modern Java
+| Buổi | Trọng tâm Doanh nghiệp | Thuật toán (DSA) | Output bắt buộc |
+|------|------------------------|------------------|-----------------|
+| Warm-up | Kiểm tra lại Day 1–6 (10 câu bản chất + 1 bài live-code) | Ôn Two Pointers / Sliding Window | Báo cáo lỗ hổng cần vá |
+| Day 7 | **Exception Handling chuẩn Production:** Checked vs Unchecked, Call Stack Unwinding, `try-with-resources`, Custom Business Exception hierarchy | #206 Reverse Linked List | Module xử lý lỗi tập trung + không nuốt exception |
+| Day 8 | **Enum, Static & Java 17–21:** Enum State Machine, `record`, `sealed class`, Switch Expression, `Optional` đúng cách | #21 Merge Two Sorted Lists | Order/Payment State Machine bằng Enum + Record |
+| Day 9 | **Bug Hunter #1 & Debugger Mastery:** Đọc/debug code người khác bằng IntelliJ Breakpoints, đọc Stack Trace, Git Branch & PR đầu tiên | #20 Valid Parentheses (Stack) | Sửa ≥ 3 bug ẩn + Pull Request tự review |
+
+#### Tuần 2 (24/12 → 30/12/2026) — Collections Internals & Hợp đồng bộ nhớ
+| Buổi | Trọng tâm Doanh nghiệp | Thuật toán (DSA) | Output bắt buộc |
+|------|------------------------|------------------|-----------------|
+| Day 10 | **List & Stack/Queue Internals:** `ArrayList` resize 1.5x vs `LinkedList` cache locality, `ArrayDeque`, `Comparable`/`Comparator` | #155 Min Stack | Benchmark & phân tích chọn cấu trúc dữ liệu |
+| Day 11 | **HashMap Deep Dive:** Bucket, hash, collision, load factor 0.75, Treeify (8). **Tự cài `MyHashMap<K,V>` bản tinh gọn** | #1 Two Sum & #242 Valid Anagram | `MyHashMap.java` + test collision |
+| Day 12 | **Hợp đồng `equals()` & `hashCode()` + `TreeMap`/`PriorityQueue`:** Bẫy quên override trong Entity/Map, khi nào dùng Heap/TreeMap | #49 Group Anagrams & #347 Top K Frequent | Demo tái hiện bug mất phần tử trong HashMap + cách vá |
+
+#### Tuần 3 (31/12/2026 → 06/01/2027) — Generics, Stream API & Multithreading
+| Buổi | Trọng tâm Doanh nghiệp | Thuật toán (DSA) | Output bắt buộc |
+|------|------------------------|------------------|-----------------|
+| Day 13 | **Generics & Functional Programming:** Type Erasure, Wildcards (PECS), Lambda, Stream API (lazy evaluation, `collect`, bẫy `parallelStream`) | #704 Binary Search & #33 Search Rotated Array | Pipeline xử lý dữ liệu bằng Stream + Generic Response |
+| Day 14 | **Multithreading & Concurrency thực chiến:** Thread lifecycle, Race Condition, `synchronized`, `volatile`, `Atomic`, `ConcurrentHashMap`, `ExecutorService` & `CompletableFuture` | #209 Minimum Size Subarray Sum | Demo tái hiện Race Condition trừ tiền 2 luồng + sửa an toàn |
+
+#### Tuần 4 (07/01 → 14/01/2027) — Maven, Logging, Testing cơ bản & Checkpoint GĐ1
+- **Build & Vận hành:** Chuyển sang dự án **Maven (`pom.xml`)**, quản lý dependency, ghi log chuẩn bằng **SLF4J + Logback** (thay `System.out.println`).
+- **Kiểm thử:** Nhập môn **JUnit 5** (viết unit test có cấu trúc Arrange–Act–Assert).
+- **Bug Hunter #2:** Đọc hiểu & refactor 1 codebase nhỏ có lỗi Concurrency + Null + Collection.
+- **🏆 CHECKPOINT GĐ1:** Mini Core Service chạy bằng Maven, dùng Java 21, Concurrent-safe, SLF4J Logging, JUnit 5 pass 100%, kèm Class & Sequence Diagram Mermaid.
+
+---
+
+### GIAI ĐOẠN 2: DATABASE SÂU, SQL THỰC CHIẾN, JDBC & TESTING
+*Tuần 5–8 (15/01 → 11/02/2027 — đã tính đệm 5–7 ngày nghỉ Tết Âm lịch, vẫn giữ Sàn Tối Thiểu Điều 15)*
+
+#### Tuần 5: Thiết kế RDBMS & SQL Truy Vấn Nâng Cao
+- PostgreSQL chạy bằng Docker, chuẩn hóa 1NF–3NF (và khi nào cần phi chuẩn hóa có chủ đích), vẽ ERD chuẩn doanh nghiệp.
+- `INNER/LEFT JOIN`, `GROUP BY / HAVING`, Subquery, CTE (`WITH`), Window Functions (`ROW_NUMBER`, `RANK`, `SUM OVER`).
+- Giải ≥ 10 bài LeetCode SQL cốt lõi (`#175, #176, #177, #178, #180, #181, #184, #185...`).
+
+#### Tuần 6: Indexing, Query Optimization & Concurrency trong DB
+- B-Tree Index, Composite Index (quy tắc Leftmost Prefix), Covering Index, đọc và tối ưu qua **`EXPLAIN ANALYZE`**.
+- **ACID, 4 mức Isolation Level**, thực nghiệm Dirty Read / Non-repeatable Read / Phantom Read trên 2 phiên PostgreSQL.
+- **Locking trong DB:** `SELECT ... FOR UPDATE` (Pessimistic Lock) vs cột `version` (Optimistic Lock) & Deadlock.
+- Hoàn tất tổng ≥ 15 bài SQL thực chiến.
+
+#### Tuần 7–8 (đệm Tết): JDBC Production, Flyway & Unit/Integration Testing
+- JDBC `PreparedStatement` + tái hiện & vá lỗ hổng **SQL Injection**.
+- **HikariCP** Connection Pool (hiểu tại sao không mở/đóng kết nối thủ công), DAO Pattern, **Flyway** quản lý version database schema.
+- **JUnit 5 + Mockito:** Tách biệt Unit Test (mock repository) và Integration Test; mục tiêu coverage tầng nghiệp vụ > 75%.
+- **🏆 CHECKPOINT GĐ2:** Module quản lý giao dịch/đơn hàng dùng Java + Maven + PostgreSQL (Docker) + HikariCP + Flyway + JUnit 5/Mockito, chứng minh được hiệu quả Index bằng `EXPLAIN ANALYZE`.
+
+---
+
+### GIAI ĐOẠN 3: SPRING BOOT, SECURITY & BẢN MVP CHO CỬA SỔ ĐỢT 1
+*Tuần 9–13 (12/02 → 18/03/2027 — Mốc sinh tử: Nộp sớm Đợt 1 trước 15/03/2027)*
+
+#### Tuần 9–10: Spring Core, Layered Architecture & Spring Data JPA
+- IoC Container, Constructor Injection, Bean Lifecycle & Scopes (bẫy lưu state trong Singleton Bean), Spring Profiles (`dev`/`prod`), Spring AOP.
+- Kiến trúc chuẩn doanh nghiệp: `Controller → Service → Repository`, DTO + MapStruct, Bean Validation (`@Valid`), `@ControllerAdvice` chuẩn hóa format lỗi, SpringDoc OpenAPI (Swagger).
+- **Spring Data JPA / Hibernate thực chiến:** Entity lifecycle, Lazy vs Eager, phát hiện & triệt tiêu **N+1 Query** (`JOIN FETCH` / `@EntityGraph`), Pagination/Sorting, và các bẫy làm hỏng **`@Transactional`**.
+- DSA bổ sung: Tree BFS/DFS cơ bản (`#104, #226, #102, #98`) & Binary Search (`#34`).
+
+#### Tuần 11: Spring Security 6, JWT & Bảo Mật API Nền Tảng
+- Security Filter Chain, BCrypt password hashing, **JWT (Access Token + Refresh Token)**, phân quyền **RBAC** (`ROLE_USER`, `ROLE_ADMIN`), CORS & phòng chống XSS/CSRF cơ bản.
+
+#### Tuần 12–13: Dockerize MVP, CI/CD, Viết CV Chuẩn ATS & Nộp Đợt 1
+- Chốt đề tài **Flagship Project** (chọn 1 và đi sâu đến cùng):
+  - *Option A (Khuyên chọn cho Bank/VNPAY HN):* **Core Wallet & Payment Ledger** (chuyển tiền, nạp/rút, sổ cái bất biến, đối soát).
+  - *Option B (Cho TMĐT/Product HN):* **Flash Sale / Ticket Booking Engine** (giữ chỗ có TTL, chống bán quá tồn kho).
+- Hoàn thiện **bản MVP v1**: `Dockerfile` + `docker-compose.yml` (1 lệnh chạy cả App + PostgreSQL), GitHub Actions CI tự động chạy test, deploy live + `README.md` tiếng Anh có sơ đồ kiến trúc & ERD.
+- Hoàn thiện **CV kỹ thuật 1 trang chuẩn ATS**, GitHub Profile, LinkedIn, TopCV/ITviec.
+- **🎯 CHECKPOINT GĐ3 (TRƯỚC 15/03/2027):** Nộp sớm **Đợt 1** (*Viettel Digital Talent, Techcombank, MB Bank, VPBank*) — vừa săn suất sớm vừa cọ xát đề Online Test thật.
+
+---
+
+### GIAI ĐOẠN 4: NÂNG CẤP FLAGSHIP PROJECT CHUẨN DOANH NGHIỆP (KHÁC BIỆT 2027)
+*Tuần 14–19 (19/03 → 29/04/2027 — Tách biệt khỏi 70% ứng viên CRUD thuần)*
+
+#### Tuần 14–15: Concurrency Control, Idempotency & Redis
+- Triển khai **chống xử lý trùng / quá bán (Double-spending / Overselling)**: `Idempotency-Key` + DB Locking / Redis Distributed Lock.
+- **Redis Caching** (Cache-aside, đặt TTL, vô hiệu hóa cache khi ghi) & **Rate Limiting** chống spam/brute-force API nhạy cảm.
+- Chạy **Load Test bằng k6 hoặc JMeter** (ví dụ 200–500 concurrent requests), ghi nhận số liệu trước/sau tối ưu vào README.
+
+#### Tuần 16–17: Messaging Bất Đồng Bộ, Bảo Mật Dữ Liệu 2027 & Integration Test
+- Tích hợp **RabbitMQ hoặc Kafka cơ bản** cho luồng bất đồng bộ (gửi thông báo biến động số dư / xác nhận đơn hàng) kèm cơ chế **Retry & Dead Letter Queue (DLQ)**.
+- **Tuân thủ An ninh dữ liệu 2027** *(gắn với Luật BVDLCN 01/2026 & Luật An ninh dữ liệu 01/07/2027)*: OWASP Top 10 checklist cho REST API, **PII Masking** trong log (che SĐT/CCCD/STK/Email), bảng **Audit Log** truy vết thao tác nhạy cảm.
+- Viết Integration Test với **Testcontainers** (chạy DB thật trong test) + **Spring Boot Actuator** & Structured Logging.
+
+#### Tuần 18–19: Hoàn Thiện Portfolio, DSA & 80 Câu Hỏi Tủ
+- Củng cố DSA chạm mốc **~60 bài LeetCode + 15 bài SQL** (tập trung bài hay ra đề Intern VN; bổ sung Graph `#200` và DP căn bản `#70, #198, #322`).
+- Viết 1–2 bài chia sẻ kỹ thuật ngắn (Viblo/GitHub Wiki) về một bài toán thật đã xử lý trong Flagship Project (ví dụ: *Cách xử lý N+1 Query* hoặc *Benchmark 3 cách chống bán quá tồn kho*).
+- **🏆 CHECKPOINT GĐ4 (29/04/2027):** Flagship Project v2 hoàn chỉnh, live demo, CI xanh, có số liệu Load Test & tài liệu kiến trúc bằng tiếng Anh; trả lời trôi chảy ≥ 85% bộ câu hỏi tủ.
+
+---
+
+### GIAI ĐOẠN 5: CHIẾN DỊCH ỨNG TUYỂN ĐỢT 2 HÀ NỘI & CHỐT OFFER
+*Tuần 20–24 (30/04 → 05/06/2027)*
+
+- **Rải CV có chọn lọc (25–40 vị trí Java Backend Intern/Fresher tại Hà Nội):** VNPAY, FPT Software, MISA, VNPT IT, MB, One Mount, Teko, Sapo, CMC Global, Rikkeisoft, Sun\*, NTQ, VMO, Sotatek...
+- **Mock Interview (3–5 buổi):** Tự thu âm trả lời 80 câu Java Core / SQL / Spring Boot / System Design cơ bản; giải thích luồng Flagship Project trên giấy; live-coding tay không AI.
+- **Chuẩn bị Behavioral (mô hình STAR) & Tiếng Anh thực dụng:** Đoạn giới thiệu bản thân + trình bày Flagship Project bằng tiếng Anh (2 phút) và tình huống xử lý bug/tranh luận kỹ thuật trong nhóm.
+- **Vòng lặp cải thiện 24 giờ:** Sau mỗi bài test hoặc buổi phỏng vấn, ghi ngay lỗ hổng vào sổ tay và vá trong vòng 24 giờ.
+- **🎯 MỤC TIÊU CUỐI:** Chốt Offer Intern Java Backend đầu tiên & onboard **T5–T6/2027**.
+
+---
+
+## 📈 BẢNG THUẬT TOÁN & SQL BẮT BUỘC (~75 BÀI THỰC CHIẾN)
+
+> Tập trung vào các dạng bài xuất hiện >85% trong bài test Online Assessment (HackerRank/Codility) và phỏng vấn Intern/Fresher tại Việt Nam.
+
+| Pattern | Số bài | GĐ | Bài tiêu biểu | Trạng thái |
+|---------|--------|----|----------------|------------|
+| Array / One-Pass | 5 | 1 | #121 ✅, #283 ✅, #75 ✅, #53, #238 | 3/5 |
+| Two Pointers | 6 | 1 | #125 ✅, #167 ✅, #11 ✅, #15 ✅, #42 ✅, #26 | 5/6 |
+| Sliding Window | 4 | 1 | #3 ✅, #209, #438, #567 | 1/4 |
+| HashMap / Counting | 6 | 1 | #1, #242, #49, #347, #128, #560 | 0/6 |
+| Stack / Queue / Heap | 6 | 1–2 | #20, #155, #232, #739, #215, #703 | 0/6 |
+| Linked List | 4 | 1 | #206, #21, #876, #141 | 0/4 |
+| Binary Search | 4 | 1–3 | #704, #33, #34, #153 | 0/4 |
+| Tree (BFS/DFS) | 6 | 3 | #104, #226, #102, #98, #110, #236 | 0/6 |
+| Graph cơ bản | 3 | 4 | #200, #133, #207 | 0/3 |
+| Dynamic Programming căn bản | 4 | 4 | #70, #198, #322, #300 | 0/4 |
+| Greedy / String thực chiến | 4 | 3–4 | #55, #134, #14, #151 | 0/4 |
+| **SQL thực chiến (LeetCode DB / PostgreSQL)** | **15+** | **2** | **#175, #176, #177, #178, #180, #181, #184, #185, #197, #550...** | **0/15** |
+| **TỔNG** | **~67–75** | | | **9/~70** |
 
 ---
 
@@ -511,21 +555,22 @@ flowchart LR
 > Nếu mentor hiện tại không thể tiếp tục, mentor mới PHẢI:
 
 ### Bước 1: Đọc tài liệu (30 phút)
-- Đọc toàn bộ README.md này — cả 13 Điều Luật và Nhật Ký Học Tập
+- Đọc toàn bộ `README.md` này — cả **16 Điều Luật**, **Khung Năng Lực Doanh Nghiệp**, **Nhật Ký Học Tập** và [docs/ENTERPRISE_WORKPLACE_GUIDE.md](docs/ENTERPRISE_WORKPLACE_GUIDE.md).
 
 ### Bước 2: Kiểm tra năng lực (1 buổi)
-- 5-10 câu hỏi bao phủ kiến thức đã học
-- 1 bài thuật toán live (không Google)
-- Review code gần nhất trên GitHub
+- 5–10 câu hỏi bao phủ kiến thức đã học (tính đến **17/12/2026**: đã xong Day 1–6, Review 01, Challenge 01–04; vừa trải qua 44 ngày gián đoạn nên BẮT BUỘC kiểm tra lại trước khi mở Day 7).
+- 1 bài thuật toán live (không Google, không AI).
+- Review code gần nhất trên GitHub (`GiaiDoan1/day06` và `GiaiDoan1/challenge04`).
 
 ### Bước 3: Tiếp tục từ đúng vị trí
-- Bắt đầu từ buổi tiếp theo trong lộ trình (không lặp, không nhảy)
-- Tuân thủ 13 Điều Luật — không được nới lỏng
-- Ghi nhật ký tiếp nối vào README.md
+- Bắt đầu từ **Buổi Warm-up Tái Khởi Động → Day 7 (Exception Handling)** trong lộ trình v3.0 (không lặp lại toàn bộ Day 1–6, không nhảy cóc).
+- Tuân thủ nghiêm ngặt **16 Điều Luật** — đặc biệt Điều 12 (bất biến nhật ký), Điều 13 (không khen xã giao), Điều 15 (chống đứt mạch) và Điều 16 (dùng AI có kiểm soát).
+- Ghi nhật ký tiếp nối vào `README.md`.
 
-### Thông tin về mentee:
-- **Phong cách:** Tiếp thu nhanh, thích phản biện, có tiềm năng tư duy kiến trúc nhưng còn non
-- **Điểm mạnh hiện tại:** Nắm cơ chế JVM/bộ nhớ ở mức cơ bản, thuật toán mảng/chuỗi đơn giản ổn
-- **Điểm yếu cần đẩy:** Git workflow chưa có thói quen, chưa quen vẽ sơ đồ, tiếng Anh kỹ thuật còn yếu, chưa đọc/debug code người khác
-- **Cách giao tiếp:** Gọi mentor là "sếp/xếp", muốn được thúc đẩy mạnh, **KHÔNG khen xã giao** — chỉ nhận xét thẳng, chỉ ra lỗ hổng
-- **Mindset:** Biết mình đang thua xa nhiều người, muốn đuổi kịp bằng kỷ luật chứ không bằng ảo tưởng
+### Thông tin về mentee (Cập nhật 17/12/2026):
+- **Địa điểm & Quỹ thời gian:** Hà Nội; cam kết 4–5 giờ/ngày (6 ngày/tuần) hướng tới Intern Hè 2027.
+- **Phong cách:** Tiếp thu nhanh, thích phản biện, có tư duy kiến trúc cơ bản tốt khi tập trung nhưng từng bị đứt mạch dài (44 ngày) → cần cơ chế giữ nhịp hằng ngày (Điều 15).
+- **Điểm mạnh hiện tại:** Đã nắm nền JVM/Stack/Heap, 4 trụ cột OOP, SOLID, Deep Copying, String Pool và một số bài Two Pointers/Sliding Window (`#15`, `#42`, `#75`, `#3`).
+- **Điểm yếu ưu tiên vá ngay:** Chưa có thói quen duy trì chuỗi học liên tục (No-Zero-Day), chưa làm việc theo Git branch/PR, chưa vẽ sơ đồ kiến trúc, chưa chạm SQL/Maven/Spring/Testing, chưa quen đọc/debug codebase người khác, tiếng Anh kỹ thuật ở mức đọc hiểu cơ bản.
+- **Cách giao tiếp:** Gọi mentor là "sếp/xếp", muốn được thúc đẩy mạnh, **KHÔNG khen xã giao** — chỉ nhận xét thẳng, lạnh, chính xác, chỉ ra lỗ hổng cần sửa.
+- **Mindset:** Kỷ luật đường dài, vượt nắng thắng mưa; biết rõ khoảng cách hiện tại và rút ngắn bằng năng lực lõi doanh nghiệp cần chứ không bằng ảo tưởng.
